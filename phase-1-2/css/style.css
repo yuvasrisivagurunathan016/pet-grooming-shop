@@ -1,0 +1,2149 @@
+
+
+:root {
+  /* Botanical Luxury Colour Palette */
+  --ivory: #F8F6EF;         
+  --sage: #E8EBDD;           
+  --olive: #A8B59A;         
+  --forest: #405746;         /* Deep Forest Green (Navigation & Primary Buttons) */
+  --forest-deep: #2B3B2F;    /* Deep Botanical Anchor (Footer) */
+  --terracotta: #C68F72;     /* Warm Terracotta (Highlights & Decorative Elements) */
+  --terracotta-text: #8F563A;/* Accessible Terracotta for small labels on Ivory/Sage */
+  --terracotta-large: #A66647;
+  --white: #FFFFFF;
+  --ink: #1E2821;
+  --ink-secondary: #334237;
+  --muted: #526155;
+
+  /* Semantic Tokens */
+  --bg-page: var(--ivory);
+  --bg-surface: var(--white);
+  --bg-card: var(--sage);
+  --bg-elevated: #FFFFFF;
+  --bg-footer: var(--forest-deep);
+  --text-primary: var(--ink);
+  --text-secondary: var(--ink-secondary);
+  --text-muted: var(--muted);
+  --border-botanical: rgba(168, 181, 154, 0.55);
+  --border-terracotta: rgba(198, 143, 114, 0.55);
+  --border-subtle: rgba(30, 40, 33, 0.08);
+  --header-bg: rgba(64, 87, 70, 0.95);
+  --header-scrolled-bg: rgba(64, 87, 70, 0.98);
+  --shadow-soft: 0 14px 36px rgba(30, 40, 33, 0.07);
+  --shadow-hover: 0 22px 48px rgba(64, 87, 70, 0.14);
+  --focus-ring: 0 0 0 3px rgba(198, 143, 114, 0.5);
+
+  /* Typography */
+  --font-heading: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Spacing & Radii */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+  --container-max: 1220px;
+  --transition-smooth: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Dark Theme Variables (Botanical Night Forest) */
+html[data-theme="dark"] {
+  --bg-page: #131915;
+  --bg-surface: #1A221D;
+  --bg-card: #222C25;
+  --bg-elevated: #28342B;
+  --bg-footer: #0D120F;
+  --text-primary: #F8F6EF;
+  --text-secondary: #E8EBDD;
+  --text-muted: #B6C0AE;
+  --border-botanical: rgba(168, 181, 154, 0.28);
+  --border-terracotta: rgba(198, 143, 114, 0.48);
+  --border-subtle: rgba(248, 246, 239, 0.1);
+  --header-bg: rgba(31, 44, 35, 0.92);
+  --header-scrolled-bg: rgba(24, 35, 28, 0.97);
+  --shadow-soft: 0 16px 40px rgba(0, 0, 0, 0.34);
+  --shadow-hover: 0 24px 52px rgba(0, 0, 0, 0.5);
+}
+
+/* ==========================================================================
+   Base Reset & Accessibility
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.7;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  background: var(--forest);
+  color: var(--white);
+  padding: 10px 18px;
+  border-radius: var(--radius-sm);
+  z-index: 2000;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+/* ==========================================================================
+   Layout Utilities & Shared Typography
+   ========================================================================== */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section-padding {
+  padding: 96px 0;
+}
+
+.section-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 56px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--terracotta-text);
+  margin-bottom: 12px;
+}
+
+html[data-theme="dark"] .section-eyebrow {
+  color: var(--terracotta);
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3.4vw, 2.85rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.75;
+}
+
+.text-gold {
+  color: var(--terracotta-large);
+  font-style: italic;
+}
+
+html[data-theme="dark"] .text-gold {
+  color: var(--terracotta);
+}
+
+/* ==========================================================================
+   Buttons & Micro-Interactions (Deep Forest Green + Muted Olive Hover)
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border-radius: var(--radius-pill);
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+  transition: transform var(--transition-smooth), background-color var(--transition-smooth),
+    border-color var(--transition-smooth), color var(--transition-smooth), box-shadow var(--transition-smooth);
+}
+
+.btn-lg {
+  padding: 15px 30px;
+  font-size: 0.96rem;
+}
+
+.btn-full {
+  width: 100%;
+}
+
+.btn-primary {
+  background-color: var(--forest);
+  color: var(--white);
+  border-color: var(--forest);
+  box-shadow: 0 10px 24px rgba(64, 87, 70, 0.22);
+}
+
+.btn-primary:hover {
+  background-color: var(--olive);
+  border-color: var(--olive);
+  color: var(--ink);
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(64, 87, 70, 0.24);
+}
+
+html[data-theme="dark"] .btn-primary {
+  background-color: var(--olive);
+  color: var(--ink);
+  border-color: var(--olive);
+}
+
+html[data-theme="dark"] .btn-primary:hover {
+  background-color: var(--sage);
+  border-color: var(--sage);
+  color: var(--ink);
+}
+
+.btn-primary .btn-arrow {
+  display: inline-block;
+  transition: transform 0.28s ease;
+}
+
+.btn-primary:hover .btn-arrow {
+  transform: translateX(4px);
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: var(--forest);
+  border-color: var(--forest);
+}
+
+html[data-theme="dark"] .btn-outline {
+  color: var(--sage);
+  border-color: var(--olive);
+}
+
+.btn-outline:hover {
+  background-color: var(--olive);
+  border-color: var(--olive);
+  color: var(--ink);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   SECTION A — STICKY DEEP FOREST GREEN NAVIGATION
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--header-bg);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(232, 235, 221, 0.16);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.site-header.is-scrolled {
+  background-color: var(--header-scrolled-bg);
+  border-bottom-color: rgba(198, 143, 114, 0.4);
+  box-shadow: 0 10px 30px rgba(30, 40, 33, 0.18);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 80px;
+  gap: 20px;
+}
+
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.brand-emblem {
+  color: var(--terracotta);
+  display: inline-flex;
+  transition: transform var(--transition-smooth);
+}
+
+.brand-logo:hover .brand-emblem {
+  transform: scale(1.06) rotate(-4deg);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-name {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--white);
+}
+
+.brand-sub {
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  color: var(--sage);
+  margin-top: 3px;
+}
+
+.primary-nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 26px;
+}
+
+.nav-link {
+  position: relative;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: rgba(248, 246, 239, 0.88);
+  padding: 6px 2px;
+  transition: color 0.25s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1.5px;
+  background-color: var(--terracotta);
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--white);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+.nav-mobile-cta {
+  display: none;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.theme-toggle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(232, 235, 221, 0.35);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--ivory);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform var(--transition-smooth), border-color var(--transition-smooth), background-color var(--transition-smooth), color var(--transition-smooth);
+}
+
+.theme-toggle:hover {
+  background-color: var(--olive);
+  border-color: var(--olive);
+  color: var(--ink);
+  transform: translateY(-2px);
+}
+
+.theme-toggle .icon-sun {
+  display: none;
+}
+
+.theme-toggle .icon-moon {
+  display: block;
+}
+
+html[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+  color: var(--ivory);
+}
+
+html[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+/* Navbar CTA inside Deep Forest Green bar */
+.nav-cta {
+  padding: 10px 20px;
+  font-size: 0.86rem;
+  background-color: var(--ivory);
+  color: var(--forest);
+  border-color: var(--ivory);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+}
+
+.nav-cta:hover {
+  background-color: var(--olive);
+  border-color: var(--olive);
+  color: var(--ink);
+}
+
+.hamburger {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(232, 235, 221, 0.35);
+  background: rgba(255, 255, 255, 0.1);
+  cursor: pointer;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.hamburger:hover {
+  background-color: var(--olive);
+  border-color: var(--olive);
+}
+
+.hamburger-line {
+  width: 18px;
+  height: 1.8px;
+  background-color: var(--ivory);
+  border-radius: 2px;
+  transition: transform 0.3s ease, opacity 0.25s ease;
+}
+
+.hamburger.is-open .hamburger-line:nth-child(1) {
+  transform: translateY(6.8px) rotate(45deg);
+}
+
+.hamburger.is-open .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.is-open .hamburger-line:nth-child(3) {
+  transform: translateY(-6.8px) rotate(-45deg);
+}
+
+/* ==========================================================================
+   SECTION B — HERO SECTION & REALISTIC MULTI-LAYER HEAD ANIMATION
+   ========================================================================== */
+.hero-section {
+  padding: 56px 0 88px;
+  position: relative;
+  background-color: var(--bg-page);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 52px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-terracotta);
+  background-color: var(--bg-card);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--terracotta-text);
+  margin-bottom: 24px;
+}
+
+html[data-theme="dark"] .hero-badge {
+  color: var(--terracotta);
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4.6vw, 4rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  margin-bottom: 22px;
+}
+
+.hero-description {
+  font-size: 1.04rem;
+  color: var(--text-muted);
+  max-width: 540px;
+  margin-bottom: 34px;
+  line-height: 1.8;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 34px;
+}
+
+.hero-tagline {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  color: var(--forest);
+}
+
+html[data-theme="dark"] .hero-tagline {
+  color: var(--sage);
+}
+
+.hero-tagline .dot {
+  color: var(--terracotta);
+}
+
+/* ==========================================================================
+   FRAMELESS REALISTIC HERO PETS & FULL-BODY SHAKING ANIMATIONS
+   Zero frame, border, arch, circle, or box — transparent background layers
+   ========================================================================== */
+.hero-visual {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.hero-pets-stage {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  aspect-ratio: 600 / 540;
+  background: transparent;
+  overflow: visible;
+}
+
+.pet-floor-shadow {
+  position: absolute;
+  bottom: 2px;
+  height: 30px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(30, 40, 33, 0.16) 0%, rgba(30, 40, 33, 0.05) 55%, transparent 78%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+html[data-theme="dark"] .pet-floor-shadow {
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.14) 55%, transparent 78%);
+}
+
+.pet-floor-shadow--dog {
+  left: 4%;
+  width: 62%;
+}
+
+.pet-floor-shadow--cat {
+  right: 2%;
+  width: 40%;
+}
+
+/* DOG FULL-BODY RIG (710x935 proportions) */
+.dog-rig {
+  position: absolute;
+  left: 0;
+  bottom: 10px;
+  width: 68%;
+  aspect-ratio: 710 / 935;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.dog-part {
+  position: absolute;
+  display: block;
+  max-width: none;
+  pointer-events: none;
+}
+
+.dog-tail {
+  left: 0%;
+  top: 70.0535%;
+  width: 23.2394%;
+  height: 21.3904%;
+  transform-origin: 85% 45%;
+  z-index: 1;
+}
+
+.dog-paws {
+  left: 10.5634%;
+  top: 78.0749%;
+  width: 85.2113%;
+  height: 21.9251%;
+  z-index: 2;
+}
+
+.dog-torso {
+  left: 11.9718%;
+  top: 35.2941%;
+  width: 83.8028%;
+  height: 50.8021%;
+  transform-origin: 55% 88%;
+  z-index: 3;
+}
+
+.dog-shoulders {
+  left: 38.0282%;
+  top: 22.4599%;
+  width: 57.0423%;
+  height: 39.5722%;
+  transform-origin: 55% 75%;
+  z-index: 4;
+}
+
+.dog-head-wrap {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  transform-origin: 55% 44%;
+  z-index: 5;
+}
+
+.dog-head-img {
+  left: 52.1127%;
+  top: 0.5348%;
+  width: 39.4366%;
+  height: 32.0856%;
+  z-index: 2;
+}
+
+.dog-ear-left {
+  left: 47.1831%;
+  top: 4.0642%;
+  width: 18.3099%;
+  height: 22.1390%;
+  transform-origin: 80% 18%;
+  z-index: 3;
+}
+
+.dog-ear-right {
+  left: 84.5070%;
+  top: 4.0642%;
+  width: 14.7887%;
+  height: 20.5348%;
+  transform-origin: 20% 20%;
+  z-index: 3;
+}
+
+/* CAT FULL-BODY RIG (390x400 proportions) */
+.cat-rig {
+  position: absolute;
+  right: -1%;
+  bottom: 10px;
+  width: 47%;
+  aspect-ratio: 390 / 400;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.cat-part {
+  position: absolute;
+  display: block;
+  max-width: none;
+  pointer-events: none;
+}
+
+.cat-tail {
+  left: 53.8462%;
+  top: 56.75%;
+  width: 44.8718%;
+  height: 34.0%;
+  transform-origin: 14% 48%;
+  z-index: 1;
+}
+
+.cat-paws {
+  left: 1.2821%;
+  top: 71.25%;
+  width: 65.3846%;
+  height: 26.25%;
+  z-index: 2;
+}
+
+.cat-torso {
+  left: 1.2821%;
+  top: 29.25%;
+  width: 65.3846%;
+  height: 56.5%;
+  transform-origin: 45% 88%;
+  z-index: 3;
+}
+
+.cat-shoulders {
+  left: 1.2821%;
+  top: 22.5%;
+  width: 56.4103%;
+  height: 35.0%;
+  transform-origin: 48% 75%;
+  z-index: 4;
+}
+
+.cat-head-wrap {
+  position: absolute;
+  left: 1.2821%;
+  top: 0.75%;
+  width: 46.1538%;
+  height: 42.0%;
+  transform-origin: 48% 82%;
+  z-index: 5;
+}
+
+.cat-head-img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.cat-eyelid {
+  top: 39.9%;
+  width: 15.56%;
+  height: 11.9%;
+  transform-origin: center top;
+  transform: scaleY(0);
+  z-index: 2;
+}
+
+.cat-eyelid-left {
+  left: 23.3%;
+}
+
+.cat-eyelid-right {
+  left: 60.0%;
+}
+
+/* ==========================================================================
+   FULL-BODY SHAKING ANIMATIONS (Head -> Shoulders -> Torso -> Tail Wave)
+   Triggered cleanly on load and replayed via IntersectionObserver
+   ========================================================================== */
+.hero-pets-stage.is-animating .dog-head-wrap {
+  animation: dogFullShakeHead 6.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+.hero-pets-stage.is-animating .dog-ear-left {
+  animation: dogEarFlapLeft 6.4s ease-in-out infinite;
+}
+
+.hero-pets-stage.is-animating .dog-ear-right {
+  animation: dogEarFlapRight 6.4s ease-in-out infinite;
+}
+
+.hero-pets-stage.is-animating .dog-shoulders {
+  animation: dogShouldersWave 6.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+.hero-pets-stage.is-animating .dog-torso {
+  animation: dogTorsoWave 6.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+}
+
+.hero-pets-stage.is-animating .dog-tail {
+  animation: dogTailWagAndShake 6.4s ease-in-out infinite;
+}
+
+/* Cat Independent Full-Body Shake + Stretch + Blink + Tail Motion */
+.hero-pets-stage.is-animating .cat-head-wrap {
+  animation: catFullShakeHead 7.6s cubic-bezier(0.42, 0, 0.58, 1) 0.5s infinite;
+}
+
+.hero-pets-stage.is-animating .cat-shoulders {
+  animation: catShouldersWave 7.6s cubic-bezier(0.42, 0, 0.58, 1) 0.5s infinite;
+}
+
+.hero-pets-stage.is-animating .cat-torso {
+  animation: catTorsoWave 7.6s cubic-bezier(0.42, 0, 0.58, 1) 0.5s infinite;
+}
+
+.hero-pets-stage.is-animating .cat-tail {
+  animation: catTailMotion 7.6s ease-in-out 0.5s infinite;
+}
+
+.hero-pets-stage.is-animating .cat-eyelid {
+  animation: catBlink 5.2s ease-in-out 1.4s infinite;
+}
+
+/* Dog Keyframes: Calm Breathing (0-44%), Head->Shoulders->Torso->Tail Shake (46-74%), Rest (75-100%) */
+@keyframes dogFullShakeHead {
+  0%, 42%, 76%, 100% { transform: rotate(0deg) translate3d(0, 0, 0); }
+  20%                { transform: rotate(-1.2deg) translate3d(0, -1.5px, 0); }
+  46%                { transform: rotate(-4.5deg) translate3d(-2px, 0, 0); }
+  50%                { transform: rotate(5.2deg) translate3d(2.5px, 0, 0); }
+  54%                { transform: rotate(-5.2deg) translate3d(-2.5px, 0, 0); }
+  58%                { transform: rotate(4.6deg) translate3d(2px, 0, 0); }
+  62%                { transform: rotate(-3.6deg) translate3d(-1.5px, 0, 0); }
+  66%                { transform: rotate(2.4deg) translate3d(1px, 0, 0); }
+  70%                { transform: rotate(-1deg) translate3d(0, 0, 0); }
+}
+
+@keyframes dogEarFlapLeft {
+  0%, 44%, 77%, 100% { transform: rotate(0deg); }
+  48%                { transform: rotate(12deg); }
+  52%                { transform: rotate(-7deg); }
+  56%                { transform: rotate(13deg); }
+  60%                { transform: rotate(-6deg); }
+  64%                { transform: rotate(9deg); }
+  69%                { transform: rotate(-3deg); }
+}
+
+@keyframes dogEarFlapRight {
+  0%, 44%, 77%, 100% { transform: rotate(0deg); }
+  48%                { transform: rotate(-9deg); }
+  52%                { transform: rotate(13deg); }
+  56%                { transform: rotate(-8deg); }
+  60%                { transform: rotate(12deg); }
+  64%                { transform: rotate(-5deg); }
+  69%                { transform: rotate(6deg); }
+}
+
+@keyframes dogShouldersWave {
+  0%, 44%, 78%, 100% { transform: rotate(0deg) translate3d(0, 0, 0) scaleY(1); }
+  22%                { transform: rotate(0deg) translate3d(0, -2px, 0) scaleY(1.012); }
+  48%                { transform: rotate(-3.2deg) translate3d(-2.5px, 0, 0); }
+  52%                { transform: rotate(3.8deg) translate3d(3px, 0, 0); }
+  56%                { transform: rotate(-3.8deg) translate3d(-3px, 0, 0); }
+  60%                { transform: rotate(3.2deg) translate3d(2.5px, 0, 0); }
+  64%                { transform: rotate(-2.2deg) translate3d(-1.5px, 0, 0); }
+  68%                { transform: rotate(1.4deg) translate3d(1px, 0, 0); }
+}
+
+@keyframes dogTorsoWave {
+  0%, 46%, 80%, 100% { transform: rotate(0deg) translate3d(0, 0, 0) scaleY(1); }
+  22%                { transform: rotate(0deg) translate3d(0, -1px, 0) scaleY(1.01); }
+  50%                { transform: rotate(-2.2deg) translate3d(-2.5px, 0, 0); }
+  54%                { transform: rotate(2.6deg) translate3d(3px, 0, 0); }
+  58%                { transform: rotate(-2.5deg) translate3d(-2.5px, 0, 0); }
+  62%                { transform: rotate(2deg) translate3d(2px, 0, 0); }
+  66%                { transform: rotate(-1.3deg) translate3d(-1px, 0, 0); }
+  71%                { transform: rotate(0.7deg) translate3d(0.5px, 0, 0); }
+}
+
+@keyframes dogTailWagAndShake {
+  0%   { transform: rotate(0deg); }
+  12%  { transform: rotate(6deg); }
+  24%  { transform: rotate(-3deg); }
+  36%  { transform: rotate(5deg); }
+  48%  { transform: rotate(0deg); }
+  53%  { transform: rotate(-9deg); }
+  58%  { transform: rotate(10deg); }
+  63%  { transform: rotate(-8deg); }
+  68%  { transform: rotate(7deg); }
+  74%  { transform: rotate(-3deg); }
+  84%  { transform: rotate(4deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Cat Keyframes: Gentle Stretch (14-28%), Head->Torso->Tail Shake (48-72%), Calm Rest */
+@keyframes catFullShakeHead {
+  0%, 44%, 74%, 100% { transform: rotate(0deg) translate3d(0, 0, 0); }
+  18%                { transform: rotate(2.6deg) translate3d(1px, -2px, 0); }
+  30%                { transform: rotate(-1.4deg) translate3d(-1px, 0, 0); }
+  48%                { transform: rotate(-3.8deg) translate3d(-1.5px, 0, 0); }
+  52%                { transform: rotate(4.2deg) translate3d(2px, 0, 0); }
+  56%                { transform: rotate(-4deg) translate3d(-2px, 0, 0); }
+  60%                { transform: rotate(3.2deg) translate3d(1.5px, 0, 0); }
+  65%                { transform: rotate(-1.8deg) translate3d(-1px, 0, 0); }
+}
+
+@keyframes catShouldersWave {
+  0%, 46%, 76%, 100% { transform: rotate(0deg) translate3d(0, 0, 0) scaleY(1); }
+  18%                { transform: rotate(0deg) translate3d(0, -2.5px, 0) scaleY(1.018); }
+  50%                { transform: rotate(-2.5deg) translate3d(-2px, 0, 0); }
+  54%                { transform: rotate(2.8deg) translate3d(2.2px, 0, 0); }
+  58%                { transform: rotate(-2.6deg) translate3d(-2px, 0, 0); }
+  62%                { transform: rotate(2deg) translate3d(1.5px, 0, 0); }
+  67%                { transform: rotate(-1deg) translate3d(-0.5px, 0, 0); }
+}
+
+@keyframes catTorsoWave {
+  0%, 48%, 78%, 100% { transform: rotate(0deg) translate3d(0, 0, 0) scaleY(1); }
+  18%                { transform: rotate(0deg) translate3d(0, -1.5px, 0) scaleY(1.022); }
+  52%                { transform: rotate(-1.8deg) translate3d(-2px, 0, 0); }
+  56%                { transform: rotate(2deg) translate3d(2px, 0, 0); }
+  60%                { transform: rotate(-1.8deg) translate3d(-1.5px, 0, 0); }
+  65%                { transform: rotate(1.2deg) translate3d(1px, 0, 0); }
+}
+
+@keyframes catTailMotion {
+  0%   { transform: rotate(0deg); }
+  16%  { transform: rotate(5deg); }
+  32%  { transform: rotate(-2deg); }
+  52%  { transform: rotate(0deg); }
+  56%  { transform: rotate(-7deg); }
+  61%  { transform: rotate(8deg); }
+  66%  { transform: rotate(-5deg); }
+  72%  { transform: rotate(4deg); }
+  86%  { transform: rotate(-1.5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes catBlink {
+  0%, 90%, 100% { transform: scaleY(0); }
+  94%, 96%      { transform: scaleY(1); }
+}
+
+/* ==========================================================================
+   SECTION C — GROOMING SERVICES (White Section + Soft Sage Cards)
+   ========================================================================== */
+.services-section {
+  background-color: var(--bg-surface);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-botanical);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--olive);
+}
+
+.service-media {
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+}
+
+.service-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.service-card:hover .service-media img {
+  transform: scale(1.06);
+}
+
+.service-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 28px 26px 26px;
+}
+
+.service-heading-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.service-title {
+  font-family: var(--font-heading);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.service-price-tag {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--terracotta-text);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-terracotta);
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+html[data-theme="dark"] .service-price-tag {
+  color: var(--terracotta);
+}
+
+.service-desc {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+.service-footer {
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.service-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: color 0.25s ease;
+}
+
+.circle-arrow {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid var(--forest);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--forest);
+  transition: background-color var(--transition-smooth), color var(--transition-smooth), transform var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+html[data-theme="dark"] .circle-arrow {
+  color: var(--sage);
+  border-color: var(--olive);
+}
+
+.service-card:hover .service-link {
+  color: var(--forest);
+}
+
+html[data-theme="dark"] .service-card:hover .service-link {
+  color: var(--sage);
+}
+
+.service-card:hover .circle-arrow {
+  background-color: var(--olive);
+  border-color: var(--olive);
+  color: var(--ink);
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   SECTION D — ABOUT OUR SALON (Soft Sage Secondary Section + White Cards)
+   ========================================================================== */
+.about-section {
+  background-color: var(--bg-card);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.about-media {
+  position: relative;
+}
+
+.about-image-frame {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1.5px solid var(--border-botanical);
+  box-shadow: var(--shadow-soft);
+}
+
+.about-image-frame img {
+  width: 100%;
+  aspect-ratio: 10 / 11;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.about-media:hover .about-image-frame img {
+  transform: scale(1.03);
+}
+
+.about-accent-card {
+  position: absolute;
+  right: -18px;
+  bottom: 28px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-terracotta);
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.accent-number {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--terracotta-text);
+  line-height: 1;
+}
+
+html[data-theme="dark"] .accent-number {
+  color: var(--terracotta);
+}
+
+.accent-label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.about-description {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+  line-height: 1.85;
+}
+
+.values-list {
+  list-style: none;
+  display: grid;
+  gap: 18px;
+}
+
+.value-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-botanical);
+  transition: transform var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.value-item:hover {
+  transform: translateX(6px);
+  border-color: var(--olive);
+}
+
+.value-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-terracotta);
+  color: var(--terracotta-text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+html[data-theme="dark"] .value-icon {
+  color: var(--terracotta);
+}
+
+.value-item:hover .value-icon {
+  background-color: var(--olive);
+  border-color: var(--olive);
+  color: var(--ink);
+  transform: scale(1.06);
+}
+
+.value-title {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.value-text {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   SECTION E — WHY PET PARENTS CHOOSE US (Soft Ivory + White Cards)
+   ========================================================================== */
+.why-section {
+  background-color: var(--bg-page);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.feature-card {
+  padding: 32px 24px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-botanical);
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--olive);
+}
+
+.feature-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-terracotta);
+  color: var(--terracotta-text);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-smooth), background-color var(--transition-smooth), color var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+html[data-theme="dark"] .feature-icon {
+  color: var(--terracotta);
+}
+
+.feature-card:hover .feature-icon {
+  background-color: var(--olive);
+  border-color: var(--olive);
+  color: var(--ink);
+  transform: scale(1.08);
+}
+
+.feature-title {
+  font-family: var(--font-heading);
+  font-size: 1.24rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+}
+
+.feature-text {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   SECTION F — GROOMING GALLERY (White Section)
+   ========================================================================== */
+.gallery-section {
+  background-color: var(--bg-surface);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 270px;
+  gap: 22px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-botanical);
+  background-color: var(--bg-card);
+  box-shadow: var(--shadow-soft);
+}
+
+.gallery-item--tall {
+  grid-row: span 2;
+}
+
+.gallery-item--wide {
+  grid-column: span 2;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.gallery-item:hover img {
+  transform: scale(1.07);
+}
+
+.gallery-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 28px 20px 18px;
+  background: linear-gradient(180deg, rgba(30, 40, 33, 0) 0%, rgba(30, 40, 33, 0.82) 100%);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  opacity: 0.94;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .gallery-caption {
+  opacity: 1;
+}
+
+.caption-tag {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #EBD1C2;
+}
+
+.caption-text {
+  font-family: var(--font-heading);
+  font-size: 1.08rem;
+}
+
+/* ==========================================================================
+   SECTION G — PRICING (Soft Sage Green Section + White Cards)
+   ========================================================================== */
+.pricing-section {
+  background-color: var(--bg-card);
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  align-items: stretch;
+}
+
+.pricing-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 36px 28px 30px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-botanical);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition-smooth), box-shadow var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.pricing-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--olive);
+}
+
+.pricing-card--featured {
+  background-color: var(--bg-elevated);
+  border: 1.5px solid var(--terracotta);
+}
+
+.pricing-badge {
+  position: absolute;
+  top: -13px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 5px 16px;
+  border-radius: var(--radius-pill);
+  background-color: var(--terracotta);
+  color: var(--ink);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  white-space: nowrap;
+}
+
+.pricing-head {
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 22px;
+}
+
+.pricing-tier {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  color: var(--terracotta-text);
+  margin-bottom: 8px;
+}
+
+html[data-theme="dark"] .pricing-tier {
+  color: var(--terracotta);
+}
+
+.pricing-name {
+  font-family: var(--font-heading);
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+
+.pricing-price {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.price-prefix {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.price-amount {
+  font-family: var(--font-heading);
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: var(--forest);
+  line-height: 1;
+}
+
+html[data-theme="dark"] .price-amount {
+  color: var(--sage);
+}
+
+.pricing-summary {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.pricing-features {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  margin-bottom: 28px;
+  flex: 1;
+}
+
+.pricing-features li {
+  position: relative;
+  padding-left: 24px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.pricing-features li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--terracotta-text);
+  font-weight: 700;
+}
+
+html[data-theme="dark"] .pricing-features li::before {
+  color: var(--terracotta);
+}
+
+.pricing-disclaimer {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ==========================================================================
+   SECTION H — TESTIMONIALS (Soft Ivory Section + White Cards)
+   ========================================================================== */
+.testimonials-section {
+  background-color: var(--bg-page);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 26px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-botanical);
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--olive);
+}
+
+.testimonial-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.sample-pill {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-botanical);
+  color: var(--forest);
+}
+
+html[data-theme="dark"] .sample-pill {
+  color: var(--sage);
+}
+
+.stars {
+  color: var(--terracotta-text);
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+}
+
+html[data-theme="dark"] .stars {
+  color: var(--terracotta);
+}
+
+.testimonial-quote {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 24px;
+  flex: 1;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.author-initials {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-terracotta);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--forest);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+html[data-theme="dark"] .author-initials {
+  color: var(--sage);
+}
+
+.author-name {
+  font-weight: 600;
+  font-size: 0.94rem;
+  color: var(--text-primary);
+}
+
+.author-pet {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   SECTION I — BOOKING (Soft Sage Section + Centered White Card)
+   ========================================================================== */
+.booking-section {
+  background-color: var(--bg-card);
+}
+
+.booking-card-centered {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 36px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-botanical);
+  box-shadow: var(--shadow-soft);
+}
+
+.booking-form {
+  display: grid;
+  gap: 18px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group--full {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.required {
+  color: var(--terracotta-text);
+}
+
+html[data-theme="dark"] .required {
+  color: var(--terracotta);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-botanical);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--forest);
+  box-shadow: var(--focus-ring);
+}
+
+.form-group input[aria-invalid="true"],
+.form-group select[aria-invalid="true"] {
+  border-color: #B4413B;
+}
+
+.error-msg {
+  min-height: 16px;
+  font-size: 0.78rem;
+  color: #A63630;
+}
+
+html[data-theme="dark"] .error-msg {
+  color: #F28B82;
+}
+
+.form-success {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-card);
+  border: 1px solid var(--forest);
+}
+
+.form-success[hidden] {
+  display: none;
+}
+
+.success-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--forest);
+  color: var(--white);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.success-title {
+  font-weight: 600;
+  font-size: 0.94rem;
+  margin-bottom: 4px;
+}
+
+.success-text {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   SECTION J — FOOTER (Deep Botanical Forest Green)
+   ========================================================================== */
+.site-footer {
+  background-color: var(--bg-footer);
+  color: #F8F6EF;
+  padding: 72px 0 32px;
+  border-top: 1px solid rgba(168, 181, 154, 0.28);
+}
+
+.brand-logo--footer .brand-name {
+  color: #FFFFFF;
+}
+
+.brand-logo--footer .brand-sub {
+  color: var(--sage);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.8fr 0.9fr 1.1fr;
+  gap: 40px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(248, 246, 239, 0.14);
+}
+
+.footer-desc {
+  margin-top: 16px;
+  margin-bottom: 24px;
+  font-size: 0.9rem;
+  color: #D2D8CC;
+  max-width: 310px;
+  line-height: 1.75;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(198, 143, 114, 0.6);
+  color: var(--terracotta);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color var(--transition-smooth), color var(--transition-smooth), transform var(--transition-smooth), border-color var(--transition-smooth);
+}
+
+.social-btn:hover {
+  background-color: var(--olive);
+  border-color: var(--olive);
+  color: var(--ink);
+  transform: translateY(-3px);
+}
+
+.footer-heading {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--white);
+  margin-bottom: 18px;
+}
+
+.footer-links,
+.footer-contact {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  font-size: 0.88rem;
+  color: #D2D8CC;
+  overflow-wrap: anywhere;
+}
+
+.footer-links a {
+  transition: color 0.25s ease, padding-left 0.25s ease;
+}
+
+.footer-links a:hover {
+  color: var(--terracotta);
+  padding-left: 4px;
+}
+
+.footer-contact span {
+  color: #E7B89E;
+  font-weight: 500;
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 26px;
+  font-size: 0.84rem;
+  color: #BCC5B5;
+}
+
+.footer-tagline {
+  letter-spacing: 0.22em;
+  font-size: 0.72rem;
+  color: #E7B89E;
+}
+
+/* ==========================================================================
+   Scroll Reveal & Back-to-Top Button
+   ========================================================================== */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.back-to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1.5px solid var(--forest);
+  background-color: var(--bg-surface);
+  color: var(--forest);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-soft);
+  cursor: pointer;
+  z-index: 900;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease, background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+html[data-theme="dark"] .back-to-top {
+  border-color: var(--olive);
+  color: var(--sage);
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background-color: var(--olive);
+  border-color: var(--olive);
+  color: var(--ink);
+  transform: translateY(-3px);
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (1440px, 1024px, 768px, 425px, 375px, 320px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .section-padding {
+    padding: 76px 0;
+  }
+
+  .nav-list {
+    gap: 18px;
+  }
+
+  .hero-grid {
+    gap: 36px;
+  }
+
+  .services-grid {
+    gap: 20px;
+  }
+
+  .about-grid {
+    gap: 40px;
+  }
+
+  .about-accent-card {
+    right: 12px;
+    bottom: 16px;
+  }
+
+  .features-grid,
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.2fr 0.8fr 1fr 1.1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 900px) {
+  .nav-cta {
+    display: none;
+  }
+
+  .hamburger {
+    display: inline-flex;
+  }
+
+  .primary-nav {
+    position: fixed;
+    top: 80px;
+    left: 0;
+    right: 0;
+    background-color: var(--forest);
+    border-bottom: 1px solid rgba(198, 143, 114, 0.45);
+    box-shadow: var(--shadow-hover);
+    padding: 24px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+    transform: translateY(-16px);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease, visibility 0.25s ease;
+  }
+
+  .primary-nav.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+  }
+
+  .nav-link {
+    font-size: 1.05rem;
+    padding: 6px 0;
+  }
+
+  .nav-mobile-cta {
+    display: block;
+    padding-top: 12px;
+    border-top: 1px solid rgba(248, 246, 239, 0.16);
+  }
+
+  .nav-mobile-cta .btn-primary {
+    background-color: var(--ivory);
+    color: var(--forest);
+    border-color: var(--ivory);
+  }
+
+  .hero-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-pets-stage {
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .services-grid,
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-rows: 230px;
+  }
+
+  .gallery-item--tall {
+    grid-row: span 1;
+  }
+
+  .gallery-item--wide {
+    grid-column: span 2;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    padding: 0 18px;
+  }
+
+  .section-padding {
+    padding: 60px 0;
+  }
+
+  .hero-section {
+    padding: 36px 0 60px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .hero-pets-stage {
+    max-width: 350px;
+  }
+
+  .features-grid,
+  .pricing-grid,
+  .gallery-grid,
+  .form-row,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-grid {
+    grid-auto-rows: 240px;
+  }
+
+  .gallery-item--wide {
+    grid-column: span 1;
+  }
+
+  .booking-card-centered {
+    padding: 26px 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 360px) {
+  .brand-name {
+    font-size: 1.02rem;
+  }
+
+  .brand-sub {
+    font-size: 0.56rem;
+    letter-spacing: 0.16em;
+  }
+
+  .hero-title {
+    font-size: 2.1rem;
+  }
+}
+
+/* ==========================================================================
+   Reduced Motion Accessibility
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .hero-pets-stage.is-animating * {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

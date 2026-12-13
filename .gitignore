@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build outputs (keep generated CSS only if needed; ignore temp caches)
+.parcel-cache/
+.vite/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Deployment artifacts
+.vercel/
+.netlify/
+
+# Lighthouse reports
+lighthouse-report.html
+lighthouse-report.json
+

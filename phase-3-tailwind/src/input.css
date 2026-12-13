@@ -1,0 +1,341 @@
+@import "tailwindcss";
+
+/* Enable attribute-based dark mode matching Phase 2 data-theme="dark" */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  --color-ivory: #F8F6EF;
+  --color-sage: #E8EBDD;
+  --color-olive: #A8B59A;
+  --color-forest: #405746;
+  --color-forest-deep: #2B3B2F;
+  --color-terracotta: #C68F72;
+  --color-terracotta-text: #8F563A;
+  --color-terracotta-large: #A66647;
+  --color-ink: #1E2821;
+  --color-ink-secondary: #334237;
+  --color-muted: #526155;
+
+  --color-dark-page: #131915;
+  --color-dark-surface: #1A221D;
+  --color-dark-card: #222C25;
+  --color-dark-elevated: #28342B;
+  --color-dark-footer: #0D120F;
+
+  --font-heading: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--color-ivory);
+    color: var(--color-ink);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html[data-theme="dark"] body {
+    background-color: var(--color-dark-page);
+    color: var(--color-ivory);
+  }
+}
+
+/* ==========================================================================
+   Frameless Realistic Full-Body Dog & Cat Shaking Rig Animations
+   ========================================================================== */
+.hero-pets-stage {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  aspect-ratio: 600 / 540;
+  background: transparent;
+  overflow: visible;
+}
+
+.pet-floor-shadow {
+  position: absolute;
+  bottom: 2px;
+  height: 30px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(30, 40, 33, 0.16) 0%, rgba(30, 40, 33, 0.05) 55%, transparent 78%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+html[data-theme="dark"] .pet-floor-shadow {
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.14) 55%, transparent 78%);
+}
+
+.pet-floor-shadow--dog { left: 4%; width: 62%; }
+.pet-floor-shadow--cat { right: 2%; width: 40%; }
+
+.dog-rig {
+  position: absolute;
+  left: 0;
+  bottom: 10px;
+  width: 68%;
+  aspect-ratio: 710 / 935;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.dog-part,
+.cat-part {
+  position: absolute;
+  display: block;
+  max-width: none;
+  pointer-events: none;
+}
+
+.dog-tail { left: 0%; top: 70.0535%; width: 23.2394%; height: 21.3904%; transform-origin: 85% 45%; z-index: 1; }
+.dog-paws { left: 10.5634%; top: 78.0749%; width: 85.2113%; height: 21.9251%; z-index: 2; }
+.dog-torso { left: 11.9718%; top: 35.2941%; width: 83.8028%; height: 50.8021%; transform-origin: 55% 88%; z-index: 3; }
+.dog-shoulders { left: 38.0282%; top: 22.4599%; width: 57.0423%; height: 39.5722%; transform-origin: 55% 75%; z-index: 4; }
+.dog-head-wrap { position: absolute; inset: 0; transform-origin: 55% 44%; z-index: 5; }
+.dog-head-img { left: 52.1127%; top: 0.5348%; width: 39.4366%; height: 32.0856%; z-index: 2; }
+.dog-ear-left { left: 47.1831%; top: 4.0642%; width: 18.3099%; height: 22.1390%; transform-origin: 80% 18%; z-index: 3; }
+.dog-ear-right { left: 84.5070%; top: 4.0642%; width: 14.7887%; height: 20.5348%; transform-origin: 20% 20%; z-index: 3; }
+
+.cat-rig {
+  position: absolute;
+  right: -1%;
+  bottom: 10px;
+  width: 47%;
+  aspect-ratio: 390 / 400;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.cat-tail { left: 53.8462%; top: 56.75%; width: 44.8718%; height: 34.0%; transform-origin: 14% 48%; z-index: 1; }
+.cat-paws { left: 1.2821%; top: 71.25%; width: 65.3846%; height: 26.25%; z-index: 2; }
+.cat-torso { left: 1.2821%; top: 29.25%; width: 65.3846%; height: 56.5%; transform-origin: 45% 88%; z-index: 3; }
+.cat-shoulders { left: 1.2821%; top: 22.5%; width: 56.4103%; height: 35.0%; transform-origin: 48% 75%; z-index: 4; }
+.cat-head-wrap { position: absolute; left: 1.2821%; top: 0.75%; width: 46.1538%; height: 42.0%; transform-origin: 48% 82%; z-index: 5; }
+.cat-head-img { inset: 0; width: 100%; height: 100%; z-index: 1; }
+.cat-eyelid { top: 39.9%; width: 15.56%; height: 11.9%; transform-origin: center top; transform: scaleY(0); z-index: 2; }
+.cat-eyelid-left { left: 23.3%; }
+.cat-eyelid-right { left: 60.0%; }
+
+.hero-pets-stage.is-animating .dog-head-wrap { animation: dogFullShakeHead 6.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+.hero-pets-stage.is-animating .dog-ear-left { animation: dogEarFlapLeft 6.4s ease-in-out infinite; }
+.hero-pets-stage.is-animating .dog-ear-right { animation: dogEarFlapRight 6.4s ease-in-out infinite; }
+.hero-pets-stage.is-animating .dog-shoulders { animation: dogShouldersWave 6.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+.hero-pets-stage.is-animating .dog-torso { animation: dogTorsoWave 6.4s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+.hero-pets-stage.is-animating .dog-tail { animation: dogTailWagAndShake 6.4s ease-in-out infinite; }
+
+.hero-pets-stage.is-animating .cat-head-wrap { animation: catFullShakeHead 7.6s cubic-bezier(0.42, 0, 0.58, 1) 0.5s infinite; }
+.hero-pets-stage.is-animating .cat-shoulders { animation: catShouldersWave 7.6s cubic-bezier(0.42, 0, 0.58, 1) 0.5s infinite; }
+.hero-pets-stage.is-animating .cat-torso { animation: catTorsoWave 7.6s cubic-bezier(0.42, 0, 0.58, 1) 0.5s infinite; }
+.hero-pets-stage.is-animating .cat-tail { animation: catTailMotion 7.6s ease-in-out 0.5s infinite; }
+.hero-pets-stage.is-animating .cat-eyelid { animation: catBlink 5.2s ease-in-out 1.4s infinite; }
+
+@keyframes dogFullShakeHead {
+  0%, 42%, 76%, 100% { transform: rotate(0deg) translate3d(0, 0, 0); }
+  20%                { transform: rotate(-1.2deg) translate3d(0, -1.5px, 0); }
+  46%                { transform: rotate(-4.5deg) translate3d(-2px, 0, 0); }
+  50%                { transform: rotate(5.2deg) translate3d(2.5px, 0, 0); }
+  54%                { transform: rotate(-5.2deg) translate3d(-2.5px, 0, 0); }
+  58%                { transform: rotate(4.6deg) translate3d(2px, 0, 0); }
+  62%                { transform: rotate(-3.6deg) translate3d(-1.5px, 0, 0); }
+  66%                { transform: rotate(2.4deg) translate3d(1px, 0, 0); }
+  70%                { transform: rotate(-1deg) translate3d(0, 0, 0); }
+}
+
+@keyframes dogEarFlapLeft {
+  0%, 44%, 77%, 100% { transform: rotate(0deg); }
+  48%                { transform: rotate(12deg); }
+  52%                { transform: rotate(-7deg); }
+  56%                { transform: rotate(13deg); }
+  60%                { transform: rotate(-6deg); }
+  64%                { transform: rotate(9deg); }
+  69%                { transform: rotate(-3deg); }
+}
+
+@keyframes dogEarFlapRight {
+  0%, 44%, 77%, 100% { transform: rotate(0deg); }
+  48%                { transform: rotate(-9deg); }
+  52%                { transform: rotate(13deg); }
+  56%                { transform: rotate(-8deg); }
+  60%                { transform: rotate(12deg); }
+  64%                { transform: rotate(-5deg); }
+  69%                { transform: rotate(6deg); }
+}
+
+@keyframes dogShouldersWave {
+  0%, 44%, 78%, 100% { transform: rotate(0deg) translate3d(0, 0, 0) scaleY(1); }
+  22%                { transform: rotate(0deg) translate3d(0, -2px, 0) scaleY(1.012); }
+  48%                { transform: rotate(-3.2deg) translate3d(-2.5px, 0, 0); }
+  52%                { transform: rotate(3.8deg) translate3d(3px, 0, 0); }
+  56%                { transform: rotate(-3.8deg) translate3d(-3px, 0, 0); }
+  60%                { transform: rotate(3.2deg) translate3d(2.5px, 0, 0); }
+  64%                { transform: rotate(-2.2deg) translate3d(-1.5px, 0, 0); }
+  68%                { transform: rotate(1.4deg) translate3d(1px, 0, 0); }
+}
+
+@keyframes dogTorsoWave {
+  0%, 46%, 80%, 100% { transform: rotate(0deg) translate3d(0, 0, 0) scaleY(1); }
+  22%                { transform: rotate(0deg) translate3d(0, -1px, 0) scaleY(1.01); }
+  50%                { transform: rotate(-2.2deg) translate3d(-2.5px, 0, 0); }
+  54%                { transform: rotate(2.6deg) translate3d(3px, 0, 0); }
+  58%                { transform: rotate(-2.5deg) translate3d(-2.5px, 0, 0); }
+  62%                { transform: rotate(2deg) translate3d(2px, 0, 0); }
+  66%                { transform: rotate(-1.3deg) translate3d(-1px, 0, 0); }
+  71%                { transform: rotate(0.7deg) translate3d(0.5px, 0, 0); }
+}
+
+@keyframes dogTailWagAndShake {
+  0%   { transform: rotate(0deg); }
+  12%  { transform: rotate(6deg); }
+  24%  { transform: rotate(-3deg); }
+  36%  { transform: rotate(5deg); }
+  48%  { transform: rotate(0deg); }
+  53%  { transform: rotate(-9deg); }
+  58%  { transform: rotate(10deg); }
+  63%  { transform: rotate(-8deg); }
+  68%  { transform: rotate(7deg); }
+  74%  { transform: rotate(-3deg); }
+  84%  { transform: rotate(4deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes catFullShakeHead {
+  0%, 44%, 74%, 100% { transform: rotate(0deg) translate3d(0, 0, 0); }
+  18%                { transform: rotate(2.6deg) translate3d(1px, -2px, 0); }
+  30%                { transform: rotate(-1.4deg) translate3d(-1px, 0, 0); }
+  48%                { transform: rotate(-3.8deg) translate3d(-1.5px, 0, 0); }
+  52%                { transform: rotate(4.2deg) translate3d(2px, 0, 0); }
+  56%                { transform: rotate(-4deg) translate3d(-2px, 0, 0); }
+  60%                { transform: rotate(3.2deg) translate3d(1.5px, 0, 0); }
+  65%                { transform: rotate(-1.8deg) translate3d(-1px, 0, 0); }
+}
+
+@keyframes catShouldersWave {
+  0%, 46%, 76%, 100% { transform: rotate(0deg) translate3d(0, 0, 0) scaleY(1); }
+  18%                { transform: rotate(0deg) translate3d(0, -2.5px, 0) scaleY(1.018); }
+  50%                { transform: rotate(-2.5deg) translate3d(-2px, 0, 0); }
+  54%                { transform: rotate(2.8deg) translate3d(2.2px, 0, 0); }
+  58%                { transform: rotate(-2.6deg) translate3d(-2px, 0, 0); }
+  62%                { transform: rotate(2deg) translate3d(1.5px, 0, 0); }
+  67%                { transform: rotate(-1deg) translate3d(-0.5px, 0, 0); }
+}
+
+@keyframes catTorsoWave {
+  0%, 48%, 78%, 100% { transform: rotate(0deg) translate3d(0, 0, 0) scaleY(1); }
+  18%                { transform: rotate(0deg) translate3d(0, -1.5px, 0) scaleY(1.022); }
+  52%                { transform: rotate(-1.8deg) translate3d(-2px, 0, 0); }
+  56%                { transform: rotate(2deg) translate3d(2px, 0, 0); }
+  60%                { transform: rotate(-1.8deg) translate3d(-1.5px, 0, 0); }
+  65%                { transform: rotate(1.2deg) translate3d(1px, 0, 0); }
+}
+
+@keyframes catTailMotion {
+  0%   { transform: rotate(0deg); }
+  16%  { transform: rotate(5deg); }
+  32%  { transform: rotate(-2deg); }
+  52%  { transform: rotate(0deg); }
+  56%  { transform: rotate(-7deg); }
+  61%  { transform: rotate(8deg); }
+  66%  { transform: rotate(-5deg); }
+  72%  { transform: rotate(4deg); }
+  86%  { transform: rotate(-1.5deg); }
+  100% { transform: rotate(0deg); }
+}
+
+@keyframes catBlink {
+  0%, 90%, 100% { transform: scaleY(0); }
+  94%, 96%      { transform: scaleY(1); }
+}
+
+/* Nav link animated underline (Warm Terracotta) */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1.5px;
+  background-color: #C68F72;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Hamburger animated lines */
+.hamburger.is-open .hamburger-line:nth-child(1) {
+  transform: translateY(6.8px) rotate(45deg);
+}
+.hamburger.is-open .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.is-open .hamburger-line:nth-child(3) {
+  transform: translateY(-6.8px) rotate(-45deg);
+}
+
+/* Mobile drawer state */
+.primary-nav.is-open {
+  transform: translateY(0);
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* Sticky header scrolled state */
+.site-header.is-scrolled {
+  border-bottom-color: rgba(198, 143, 114, 0.45);
+  box-shadow: 0 10px 30px rgba(30, 40, 33, 0.18);
+}
+
+/* Scroll reveal transition */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Back-to-top visible state */
+.back-to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .hero-pets-stage.is-animating * {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

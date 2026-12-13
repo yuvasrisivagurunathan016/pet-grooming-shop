@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PAW &amp; POLISH — Luxury Pet Grooming Salon &amp; Spa</title>
+  <meta name="description" content="PAW &amp; POLISH is a serene botanical luxury pet grooming salon and spa offering gentle full grooming, botanical baths, and breed-inspired styling for dogs and cats.">
+
+  <!-- Google Fonts: Playfair Display & Poppins (Non-blocking) + Preload Hero Layers -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="assets/images/dog-torso.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/images/cat-torso.webp" fetchpriority="high">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600&display=swap"></noscript>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23405746' stroke='%23C68F72' stroke-width='2'/%3E%3Ccircle cx='20' cy='23' r='5' fill='%23F8F6EF'/%3E%3C/svg%3E">
+
+  <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="bg-ivory text-ink font-body leading-relaxed transition-colors duration-300 dark:bg-dark-page dark:text-ivory">
+  <a
+    href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-lg focus:bg-forest focus:px-4 focus:py-2.5 focus:text-sm focus:font-medium focus:text-white focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-terracotta"
+  >
+    Skip to main content
+  </a>
+
+  <!-- SECTION A — NAVIGATION (Deep Forest Green) -->
+  <header
+    id="site-header"
+    class="site-header sticky top-0 z-40 border-b border-sage/15 bg-forest/95 backdrop-blur-md transition-all duration-300 dark:bg-[#1F2C23]/95"
+  >
+    <div class="mx-auto flex min-h-20 max-w-[1220px] items-center justify-between gap-5 px-4.5 sm:px-6">
+      <a href="#home" class="group inline-flex shrink-0 items-center gap-3">
+        <span class="inline-flex text-terracotta transition-transform duration-300 group-hover:scale-105 group-hover:-rotate-3" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.25"/>
+            <path d="M20 28.5C15.8 28.5 13 26.2 13 23.1C13 20.6 15.9 18.2 20 18.2C24.1 18.2 27 20.6 27 23.1C27 26.2 24.2 28.5 20 28.5Z" stroke="currentColor" stroke-width="1.4"/>
+            <ellipse cx="12.6" cy="16.4" rx="1.9" ry="2.6" transform="rotate(-18 12.6 16.4)" stroke="currentColor" stroke-width="1.3"/>
+            <ellipse cx="17.3" cy="12.9" rx="1.9" ry="2.7" transform="rotate(-6 17.3 12.9)" stroke="currentColor" stroke-width="1.3"/>
+            <ellipse cx="22.7" cy="12.9" rx="1.9" ry="2.7" transform="rotate(6 22.7 12.9)" stroke="currentColor" stroke-width="1.3"/>
+            <ellipse cx="27.4" cy="16.4" rx="1.9" ry="2.6" transform="rotate(18 27.4 16.4)" stroke="currentColor" stroke-width="1.3"/>
+          </svg>
+        </span>
+        <span class="flex flex-col leading-none">
+          <span class="font-heading text-base font-bold tracking-[0.08em] text-white sm:text-[1.2rem]">PAW &amp; POLISH</span>
+          <span class="mt-1 text-[0.58rem] font-medium tracking-[0.22em] text-sage sm:text-[0.62rem]">LUXURY PET SPA</span>
+        </span>
+      </a>
+
+      <nav
+        id="primary-nav"
+        aria-label="Primary Navigation"
+        class="primary-nav pointer-events-none invisible fixed inset-x-0 top-20 flex -translate-y-4 flex-col gap-5 border-b border-terracotta/45 bg-forest p-6 opacity-0 shadow-2xl transition-all duration-300 dark:bg-[#1F2C23] lg:pointer-events-auto lg:visible lg:static lg:translate-y-0 lg:flex-row lg:items-center lg:border-0 lg:bg-transparent lg:p-0 lg:opacity-100 lg:shadow-none dark:lg:bg-transparent"
+      >
+        <ul class="flex flex-col items-start gap-3.5 lg:flex-row lg:items-center lg:gap-5 xl:gap-6">
+          <li><a href="#home" class="nav-link active relative py-1.5 text-base font-medium text-ivory/90 transition-colors hover:text-white lg:text-[0.9rem]">Home</a></li>
+          <li><a href="#services" class="nav-link relative py-1.5 text-base font-medium text-ivory/90 transition-colors hover:text-white lg:text-[0.9rem]">Services</a></li>
+          <li><a href="#about" class="nav-link relative py-1.5 text-base font-medium text-ivory/90 transition-colors hover:text-white lg:text-[0.9rem]">About Us</a></li>
+          <li><a href="#gallery" class="nav-link relative py-1.5 text-base font-medium text-ivory/90 transition-colors hover:text-white lg:text-[0.9rem]">Gallery</a></li>
+          <li><a href="#pricing" class="nav-link relative py-1.5 text-base font-medium text-ivory/90 transition-colors hover:text-white lg:text-[0.9rem]">Pricing</a></li>
+          <li><a href="#booking" class="nav-link relative py-1.5 text-base font-medium text-ivory/90 transition-colors hover:text-white lg:text-[0.9rem]">Contact</a></li>
+        </ul>
+        <div class="nav-mobile-cta border-t border-ivory/15 pt-3 lg:hidden">
+          <a
+            href="#booking"
+            class="inline-flex w-full items-center justify-center rounded-full bg-ivory px-6 py-3 text-sm font-medium text-forest transition-all hover:bg-olive hover:text-ink"
+          >
+            Book an Appointment
+          </a>
+        </div>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <button
+          type="button"
+          id="theme-toggle"
+          aria-label="Switch to dark theme"
+          aria-pressed="false"
+          title="Toggle light/dark theme"
+          class="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-full border border-sage/35 bg-white/10 text-ivory transition-all duration-300 hover:-translate-y-0.5 hover:border-olive hover:bg-olive hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50"
+        >
+          <svg class="hidden dark:block" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="block dark:hidden" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a
+          href="#booking"
+          class="hidden items-center justify-center rounded-full bg-ivory px-5 py-2.5 text-[0.86rem] font-medium text-forest shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-olive hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50 lg:inline-flex"
+        >
+          Book an Appointment
+        </a>
+
+        <button
+          type="button"
+          id="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          class="hamburger inline-flex h-[42px] w-[42px] cursor-pointer flex-col items-center justify-center gap-[5px] rounded-full border border-sage/35 bg-white/10 transition-colors hover:border-olive hover:bg-olive focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50 lg:hidden"
+        >
+          <span class="hamburger-line h-[1.8px] w-[18px] rounded bg-ivory transition-all duration-300"></span>
+          <span class="hamburger-line h-[1.8px] w-[18px] rounded bg-ivory transition-all duration-200"></span>
+          <span class="hamburger-line h-[1.8px] w-[18px] rounded bg-ivory transition-all duration-300"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION B — HERO SECTION (Soft Ivory + Realistic Layered Head Animation) -->
+    <section id="home" aria-labelledby="hero-heading" class="bg-ivory pt-9 pb-16 dark:bg-dark-page sm:pt-14 sm:pb-22">
+      <div class="mx-auto grid max-w-[1220px] grid-cols-1 items-center gap-10 px-4.5 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:gap-13">
+        <div class="reveal text-center lg:text-left">
+          <span class="mb-6 inline-flex items-center rounded-full border border-terracotta/55 bg-sage px-4 py-2 text-[0.72rem] font-semibold tracking-[0.18em] text-terracotta-text dark:bg-dark-card dark:text-terracotta">
+            PREMIUM PET GROOMING EXPERIENCE
+          </span>
+
+          <h1 id="hero-heading" class="mb-5.5 font-heading text-[clamp(2rem,4.6vw,4rem)] leading-[1.12] font-semibold tracking-[-0.01em] text-ink dark:text-ivory">
+            Where Every Pet Deserves a <span class="italic text-terracotta-large dark:text-terracotta">Little Luxury.</span>
+          </h1>
+
+          <p class="mx-auto mb-8.5 max-w-[540px] text-[1.02rem] leading-[1.8] text-muted dark:text-[#B6C0AE] lg:mx-0">
+            Because your furry companions deserve more than grooming. We provide gentle care,
+            premium treatments and a relaxing spa experience that keeps your pets looking and
+            feeling their best.
+          </p>
+
+          <div class="mb-8.5 flex flex-col justify-center gap-3.5 sm:flex-row lg:justify-start">
+            <a
+              href="#booking"
+              class="group inline-flex items-center justify-center gap-2.5 rounded-full bg-forest px-7.5 py-3.5 text-[0.96rem] font-medium text-white shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:bg-olive hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50 dark:bg-olive dark:text-ink dark:hover:bg-sage"
+            >
+              <span>Book an Appointment</span>
+              <span class="inline-block transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+            </a>
+            <a
+              href="#services"
+              class="inline-flex items-center justify-center rounded-full border-[1.5px] border-forest bg-transparent px-7.5 py-3.5 text-[0.96rem] font-medium text-forest transition-all duration-300 hover:-translate-y-0.5 hover:border-olive hover:bg-olive hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50 dark:border-olive dark:text-sage"
+            >
+              Explore Our Services
+            </a>
+          </div>
+
+          <p class="inline-flex items-center gap-3.5 text-[0.76rem] font-semibold tracking-[0.28em] text-forest dark:text-sage" aria-label="Love, Care, Groom">
+            <span>LOVE</span>
+            <span class="text-terracotta" aria-hidden="true">&bull;</span>
+            <span>CARE</span>
+            <span class="text-terracotta" aria-hidden="true">&bull;</span>
+            <span>GROOM</span>
+          </p>
+        </div>
+
+        <div class="reveal flex items-end justify-center">
+          <div
+            id="hero-pet-stage"
+            role="img"
+            aria-label="A real Golden Retriever and a British Shorthair cat standing and sitting side by side without any frame, gently shaking their full bodies, flapping ears, and swaying tails"
+            class="hero-pets-stage mx-auto max-w-[350px] sm:max-w-[480px] lg:max-w-[600px]"
+          >
+            <div class="pet-floor-shadow pet-floor-shadow--dog" aria-hidden="true"></div>
+            <div class="pet-floor-shadow pet-floor-shadow--cat" aria-hidden="true"></div>
+
+            <!-- FULL-BODY GOLDEN RETRIEVER RIG -->
+            <div class="dog-rig" aria-hidden="true">
+              <img src="assets/images/dog-tail.webp" alt="" class="dog-part dog-tail" width="165" height="200">
+              <img src="assets/images/dog-paws.webp" alt="" class="dog-part dog-paws" width="605" height="205">
+              <img src="assets/images/dog-torso.webp" alt="" class="dog-part dog-torso" width="595" height="475">
+              <img src="assets/images/dog-shoulders.webp" alt="" class="dog-part dog-shoulders" width="405" height="370">
+              <div class="dog-head-wrap">
+                <img src="assets/images/dog-head.webp" alt="" class="dog-part dog-head-img" width="280" height="300">
+                <img src="assets/images/dog-ear-left.webp" alt="" class="dog-part dog-ear-left" width="130" height="207">
+                <img src="assets/images/dog-ear-right.webp" alt="" class="dog-part dog-ear-right" width="105" height="192">
+              </div>
+            </div>
+
+            <!-- FULL-BODY BRITISH SHORTHAIR CAT RIG -->
+            <div class="cat-rig" aria-hidden="true">
+              <img src="assets/images/cat-tail.webp" alt="" class="cat-part cat-tail" width="175" height="136">
+              <img src="assets/images/cat-paws.webp" alt="" class="cat-part cat-paws" width="255" height="105">
+              <img src="assets/images/cat-torso.webp" alt="" class="cat-part cat-torso" width="255" height="226">
+              <img src="assets/images/cat-shoulders.webp" alt="" class="cat-part cat-shoulders" width="220" height="140">
+              <div class="cat-head-wrap">
+                <img src="assets/images/cat-head.webp" alt="" class="cat-part cat-head-img" width="180" height="168">
+                <img src="assets/images/cat-eyelid-left.webp" alt="" class="cat-part cat-eyelid cat-eyelid-left" width="28" height="20">
+                <img src="assets/images/cat-eyelid-right.webp" alt="" class="cat-part cat-eyelid cat-eyelid-right" width="28" height="20">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION C — GROOMING SERVICES (White Section + Soft Sage Cards) -->
+    <section id="services" aria-labelledby="services-heading" class="bg-white py-16 dark:bg-dark-surface sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-[1220px] px-4.5 sm:px-6">
+        <div class="reveal mx-auto mb-14 max-w-[680px] text-center">
+          <span class="mb-3 inline-block text-[0.74rem] font-semibold tracking-[0.22em] uppercase text-terracotta-text dark:text-terracotta">OUR TREATMENTS</span>
+          <h2 id="services-heading" class="mb-4 font-heading text-[clamp(1.75rem,3.4vw,2.85rem)] leading-tight font-semibold text-ink dark:text-ivory">
+            Our Premium Grooming Services
+          </h2>
+          <p class="text-base leading-relaxed text-muted dark:text-[#B6C0AE]">
+            Thoughtfully designed treatments to keep your furry friends happy, healthy and looking their best.
+          </p>
+        </div>
+
+        <div class="mx-auto grid max-w-[540px] grid-cols-1 items-stretch gap-7 lg:max-w-none lg:grid-cols-3">
+          <!-- Card 1 -->
+          <article class="reveal group flex flex-col overflow-hidden rounded-[18px] border border-olive/55 bg-sage shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-2 hover:border-olive hover:shadow-[0_22px_48px_rgba(64,87,70,0.14)] dark:bg-dark-card dark:shadow-[0_16px_40px_rgba(0,0,0,0.34)]">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img
+                src="assets/images/service-full-grooming.webp"
+                alt="Freshly groomed cream apricot Toy Poodle sitting on a warm ivory grooming table"
+                width="640"
+                height="480"
+                loading="lazy"
+                class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              >
+            </div>
+            <div class="flex flex-1 flex-col p-6.5 pb-6">
+              <div class="mb-3 flex items-baseline justify-between gap-2.5">
+                <h3 class="font-heading text-[1.45rem] font-semibold text-ink dark:text-ivory">Full Grooming</h3>
+                <span class="rounded-full border border-terracotta/55 bg-white px-2.5 py-0.5 text-xs font-semibold whitespace-nowrap text-terracotta-text dark:bg-dark-surface dark:text-terracotta">From &#8377;999</span>
+              </div>
+              <p class="mb-6 flex-1 text-[0.94rem] text-muted dark:text-[#B6C0AE]">
+                A complete grooming experience including bathing, drying, brushing, haircut and finishing touches. Complete care packages up to &#8377;2,499.
+              </p>
+              <div class="border-t border-ink/10 pt-4 dark:border-ivory/10">
+                <a href="#booking" data-service-select="Full Grooming – ₹999" class="flex items-center justify-between text-[0.9rem] font-semibold text-ink transition-colors group-hover:text-forest dark:text-ivory dark:group-hover:text-sage">
+                  <span>Explore Service</span>
+                  <span class="inline-flex h-9.5 w-9.5 items-center justify-center rounded-full border border-forest text-forest transition-all duration-300 group-hover:translate-x-1 group-hover:border-olive group-hover:bg-olive group-hover:text-ink dark:border-olive dark:text-sage" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14M13 6l6 6-6 6"/>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="reveal group flex flex-col overflow-hidden rounded-[18px] border border-olive/55 bg-sage shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-2 hover:border-olive hover:shadow-[0_22px_48px_rgba(64,87,70,0.14)] dark:bg-dark-card dark:shadow-[0_16px_40px_rgba(0,0,0,0.34)]">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img
+                src="assets/images/service-bath-spa.webp"
+                alt="Fluffy cream puppy wrapped in a soft warm ivory spa towel after a gentle bath"
+                width="640"
+                height="480"
+                loading="lazy"
+                class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              >
+            </div>
+            <div class="flex flex-1 flex-col p-6.5 pb-6">
+              <div class="mb-3 flex items-baseline justify-between gap-2.5">
+                <h3 class="font-heading text-[1.45rem] font-semibold text-ink dark:text-ivory">Bath &amp; Spa</h3>
+                <span class="rounded-full border border-terracotta/55 bg-white px-2.5 py-0.5 text-xs font-semibold whitespace-nowrap text-terracotta-text dark:bg-dark-surface dark:text-terracotta">From &#8377;499</span>
+              </div>
+              <p class="mb-6 flex-1 text-[0.94rem] text-muted dark:text-[#B6C0AE]">
+                Relaxing baths with gentle pet-friendly products, coat conditioning and refreshing care. Luxury Spa upgrades from &#8377;1,499.
+              </p>
+              <div class="border-t border-ink/10 pt-4 dark:border-ivory/10">
+                <a href="#booking" data-service-select="Bathing – ₹499" class="flex items-center justify-between text-[0.9rem] font-semibold text-ink transition-colors group-hover:text-forest dark:text-ivory dark:group-hover:text-sage">
+                  <span>Explore Service</span>
+                  <span class="inline-flex h-9.5 w-9.5 items-center justify-center rounded-full border border-forest text-forest transition-all duration-300 group-hover:translate-x-1 group-hover:border-olive group-hover:bg-olive group-hover:text-ink dark:border-olive dark:text-sage" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14M13 6l6 6-6 6"/>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="reveal group flex flex-col overflow-hidden rounded-[18px] border border-olive/55 bg-sage shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-2 hover:border-olive hover:shadow-[0_22px_48px_rgba(64,87,70,0.14)] dark:bg-dark-card dark:shadow-[0_16px_40px_rgba(0,0,0,0.34)]">
+            <div class="aspect-[4/3] overflow-hidden">
+              <img
+                src="assets/images/service-styling-cat.webp"
+                alt="Seal bicolor Ragdoll cat being gently brushed on a warm linen cushion in a sunlit grooming salon"
+                width="640"
+                height="480"
+                loading="lazy"
+                class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              >
+            </div>
+            <div class="flex flex-1 flex-col p-6.5 pb-6">
+              <div class="mb-3 flex items-baseline justify-between gap-2.5">
+                <h3 class="font-heading text-[1.45rem] font-semibold text-ink dark:text-ivory">Styling &amp; Trimming</h3>
+                <span class="rounded-full border border-terracotta/55 bg-white px-2.5 py-0.5 text-xs font-semibold whitespace-nowrap text-terracotta-text dark:bg-dark-surface dark:text-terracotta">From &#8377;499</span>
+              </div>
+              <p class="mb-6 flex-1 text-[0.94rem] text-muted dark:text-[#B6C0AE]">
+                Personalized haircuts, breed-inspired styling and precise trimming for a polished look. Add-on nail &amp; coat styling from &#8377;499.
+              </p>
+              <div class="border-t border-ink/10 pt-4 dark:border-ivory/10">
+                <a href="#booking" data-service-select="Haircut & Styling – ₹499" class="flex items-center justify-between text-[0.9rem] font-semibold text-ink transition-colors group-hover:text-forest dark:text-ivory dark:group-hover:text-sage">
+                  <span>Explore Service</span>
+                  <span class="inline-flex h-9.5 w-9.5 items-center justify-center rounded-full border border-forest text-forest transition-all duration-300 group-hover:translate-x-1 group-hover:border-olive group-hover:bg-olive group-hover:text-ink dark:border-olive dark:text-sage" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M5 12h14M13 6l6 6-6 6"/>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION D — ABOUT OUR SALON (Soft Sage Secondary Section + White Cards) -->
+    <section id="about" aria-labelledby="about-heading" class="bg-sage py-16 dark:bg-dark-card sm:py-20 lg:py-24">
+      <div class="mx-auto grid max-w-[1220px] grid-cols-1 items-center gap-10 px-4.5 sm:px-6 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16">
+        <div class="reveal group relative">
+          <div class="overflow-hidden rounded-[26px] border-[1.5px] border-olive/55 shadow-[0_14px_36px_rgba(30,40,33,0.07)]">
+            <img
+              src="assets/images/about-salon.webp"
+              alt="Gentle groomer brushing a relaxed Cavalier King Charles Spaniel in a warm sunlit luxury pet spa"
+              width="680"
+              height="740"
+              loading="lazy"
+              class="aspect-[10/11] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+            >
+          </div>
+          <div class="absolute right-3 bottom-4 flex flex-col gap-0.5 rounded-[18px] border border-terracotta/55 bg-white px-5.5 py-4.5 shadow-lg dark:bg-dark-surface lg:-right-4.5 lg:bottom-7">
+            <span class="font-heading text-[1.8rem] leading-none font-bold text-terracotta-text dark:text-terracotta">1:1</span>
+            <span class="text-[0.78rem] font-medium text-ink-secondary dark:text-sage">Calm, Unhurried Care</span>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <span class="mb-3 inline-block text-[0.74rem] font-semibold tracking-[0.22em] uppercase text-terracotta-text dark:text-terracotta">ABOUT OUR SALON</span>
+          <h2 id="about-heading" class="mb-4 font-heading text-[clamp(1.75rem,3.4vw,2.85rem)] leading-tight font-semibold text-ink dark:text-ivory">
+            More Than Grooming. A Little Extra Love.
+          </h2>
+          <p class="mb-8 text-base leading-[1.85] text-muted dark:text-[#B6C0AE]">
+            At our salon, we believe every pet deserves patience, kindness and exceptional care.
+            Our grooming experience combines professional techniques, quality products and a
+            comfortable environment to make every visit special.
+          </p>
+
+          <ul class="grid gap-4.5">
+            <li class="group flex items-start gap-4 rounded-[18px] border border-olive/55 bg-white px-4.5 py-4 transition-all duration-300 hover:translate-x-1.5 hover:border-olive dark:bg-dark-surface">
+              <span class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-terracotta/55 bg-sage text-terracotta-text transition-all duration-300 group-hover:scale-105 group-hover:border-olive group-hover:bg-olive group-hover:text-ink dark:bg-dark-card dark:text-terracotta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21s-7-4.35-9.33-8.36C.8 9.4 2.4 5.5 6.2 4.7A5.3 5.3 0 0 1 12 7.2a5.3 5.3 0 0 1 5.8-2.5c3.8.8 5.4 4.7 3.53 7.94C19 16.65 12 21 12 21z"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="mb-1 font-heading text-[1.15rem] font-semibold text-ink dark:text-ivory">Gentle Care</h3>
+                <p class="text-[0.9rem] text-muted dark:text-[#B6C0AE]">Unhurried, compassionate handling tailored to your pet&rsquo;s comfort level.</p>
+              </div>
+            </li>
+
+            <li class="group flex items-start gap-4 rounded-[18px] border border-olive/55 bg-white px-4.5 py-4 transition-all duration-300 hover:translate-x-1.5 hover:border-olive dark:bg-dark-surface">
+              <span class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-terracotta/55 bg-sage text-terracotta-text transition-all duration-300 group-hover:scale-105 group-hover:border-olive group-hover:bg-olive group-hover:text-ink dark:bg-dark-card dark:text-terracotta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4L8.12 15.88M14.47 14.48L20 20M8.12 8.12L12 12"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="mb-1 font-heading text-[1.15rem] font-semibold text-ink dark:text-ivory">Professional Grooming</h3>
+                <p class="text-[0.9rem] text-muted dark:text-[#B6C0AE]">Refined coat care, breed-aware scissoring, and thoughtful finishing details.</p>
+              </div>
+            </li>
+
+            <li class="group flex items-start gap-4 rounded-[18px] border border-olive/55 bg-white px-4.5 py-4 transition-all duration-300 hover:translate-x-1.5 hover:border-olive dark:bg-dark-surface">
+              <span class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-terracotta/55 bg-sage text-terracotta-text transition-all duration-300 group-hover:scale-105 group-hover:border-olive group-hover:bg-olive group-hover:text-ink dark:bg-dark-card dark:text-terracotta" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8L12 14.6l-5 3.6 1.9-5.8L4 8.8h6.1z"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="mb-1 font-heading text-[1.15rem] font-semibold text-ink dark:text-ivory">Pet Happiness</h3>
+                <p class="text-[0.9rem] text-muted dark:text-[#B6C0AE]">A calm, soothing studio where tails wag and every companion leaves feeling loved.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION E — WHY PET PARENTS CHOOSE US (Soft Ivory + White Cards) -->
+    <section id="why-us" aria-labelledby="why-heading" class="bg-ivory py-16 dark:bg-dark-page sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-[1220px] px-4.5 sm:px-6">
+        <div class="reveal mx-auto mb-14 max-w-[680px] text-center">
+          <span class="mb-3 inline-block text-[0.74rem] font-semibold tracking-[0.22em] uppercase text-terracotta-text dark:text-terracotta">THE PAW &amp; POLISH STANDARD</span>
+          <h2 id="why-heading" class="font-heading text-[clamp(1.75rem,3.4vw,2.85rem)] leading-tight font-semibold text-ink dark:text-ivory">
+            Why Pet Parents Love Us
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="reveal group rounded-[18px] border border-olive/55 bg-white px-6 py-8 text-center shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-1.5 hover:border-olive hover:shadow-[0_22px_48px_rgba(64,87,70,0.14)] dark:bg-dark-surface">
+            <span class="mx-auto mb-4.5 inline-flex h-14 w-14 items-center justify-center rounded-full border border-terracotta/55 bg-sage text-terracotta-text transition-all duration-300 group-hover:scale-105 group-hover:border-olive group-hover:bg-olive group-hover:text-ink dark:bg-dark-card dark:text-terracotta" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l3 6 6 .9-4.4 4.3 1 6.1L12 16.4l-5.6 2.9 1-6.1L3 8.9 9 8z"/>
+              </svg>
+            </span>
+            <h3 class="mb-2.5 font-heading text-[1.24rem] font-semibold text-ink dark:text-ivory">Experienced Groomers</h3>
+            <p class="text-[0.9rem] text-muted dark:text-[#B6C0AE]">Skilled professionals who understand different pet grooming needs.</p>
+          </article>
+
+          <article class="reveal group rounded-[18px] border border-olive/55 bg-white px-6 py-8 text-center shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-1.5 hover:border-olive hover:shadow-[0_22px_48px_rgba(64,87,70,0.14)] dark:bg-dark-surface">
+            <span class="mx-auto mb-4.5 inline-flex h-14 w-14 items-center justify-center rounded-full border border-terracotta/55 bg-sage text-terracotta-text transition-all duration-300 group-hover:scale-105 group-hover:border-olive group-hover:bg-olive group-hover:text-ink dark:bg-dark-card dark:text-terracotta" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8z"/>
+              </svg>
+            </span>
+            <h3 class="mb-2.5 font-heading text-[1.24rem] font-semibold text-ink dark:text-ivory">Gentle Pet Care</h3>
+            <p class="text-[0.9rem] text-muted dark:text-[#B6C0AE]">Patient and caring handling for a comfortable experience.</p>
+          </article>
+
+          <article class="reveal group rounded-[18px] border border-olive/55 bg-white px-6 py-8 text-center shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-1.5 hover:border-olive hover:shadow-[0_22px_48px_rgba(64,87,70,0.14)] dark:bg-dark-surface">
+            <span class="mx-auto mb-4.5 inline-flex h-14 w-14 items-center justify-center rounded-full border border-terracotta/55 bg-sage text-terracotta-text transition-all duration-300 group-hover:scale-105 group-hover:border-olive group-hover:bg-olive group-hover:text-ink dark:bg-dark-card dark:text-terracotta" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.7l3.2 4.6c1.5 2.2 2.8 4 2.8 6.4a6 6 0 1 1-12 0c0-2.4 1.3-4.2 2.8-6.4L12 2.7z"/>
+              </svg>
+            </span>
+            <h3 class="mb-2.5 font-heading text-[1.24rem] font-semibold text-ink dark:text-ivory">Premium Products</h3>
+            <p class="text-[0.9rem] text-muted dark:text-[#B6C0AE]">Quality pet-friendly grooming products.</p>
+          </article>
+
+          <article class="reveal group rounded-[18px] border border-olive/55 bg-white px-6 py-8 text-center shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-1.5 hover:border-olive hover:shadow-[0_22px_48px_rgba(64,87,70,0.14)] dark:bg-dark-surface">
+            <span class="mx-auto mb-4.5 inline-flex h-14 w-14 items-center justify-center rounded-full border border-terracotta/55 bg-sage text-terracotta-text transition-all duration-300 group-hover:scale-105 group-hover:border-olive group-hover:bg-olive group-hover:text-ink dark:bg-dark-card dark:text-terracotta" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2l7 3.5v6c0 5-3.2 9.4-7 10.5-3.8-1.1-7-5.5-7-10.5v-6L12 2z"/>
+                <path d="M9 12l2 2 4-4"/>
+              </svg>
+            </span>
+            <h3 class="mb-2.5 font-heading text-[1.24rem] font-semibold text-ink dark:text-ivory">Clean &amp; Safe Environment</h3>
+            <p class="text-[0.9rem] text-muted dark:text-[#B6C0AE]">A hygienic and welcoming salon experience.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION F — GROOMING GALLERY (White Section) -->
+    <section id="gallery" aria-labelledby="gallery-heading" class="bg-white py-16 dark:bg-dark-surface sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-[1220px] px-4.5 sm:px-6">
+        <div class="reveal mx-auto mb-14 max-w-[680px] text-center">
+          <span class="mb-3 inline-block text-[0.74rem] font-semibold tracking-[0.22em] uppercase text-terracotta-text dark:text-terracotta">SALON PORTFOLIO</span>
+          <h2 id="gallery-heading" class="mb-4 font-heading text-[clamp(1.75rem,3.4vw,2.85rem)] leading-tight font-semibold text-ink dark:text-ivory">
+            A Glimpse of Our Happy Customers
+          </h2>
+          <p class="text-base leading-relaxed text-muted dark:text-[#B6C0AE]">
+            Fresh coats, soothing bath moments, and gentle transformations from our spa studio.
+          </p>
+        </div>
+
+        <div class="grid auto-rows-[240px] grid-cols-1 gap-5.5 sm:auto-rows-[230px] sm:grid-cols-2 lg:auto-rows-[270px] lg:grid-cols-3">
+          <figure class="reveal group relative overflow-hidden rounded-[18px] border border-olive/55 bg-sage shadow-[0_14px_36px_rgba(30,40,33,0.07)] dark:bg-dark-card lg:row-span-2">
+            <img
+              src="assets/images/gallery-1.webp"
+              alt="Freshly groomed Golden Retriever wearing a soft champagne silk ribbon"
+              width="600"
+              height="750"
+              loading="lazy"
+              class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+            >
+            <figcaption class="absolute inset-x-0 bottom-0 flex flex-col gap-0.5 bg-gradient-to-t from-ink/85 to-transparent px-5 pt-7 pb-4.5 text-white">
+              <span class="text-[0.68rem] font-semibold tracking-[0.16em] uppercase text-[#EBD1C2]">Freshly Groomed</span>
+              <span class="font-heading text-[1.08rem]">Silky Golden Coat Finish</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal group relative overflow-hidden rounded-[18px] border border-olive/55 bg-sage shadow-[0_14px_36px_rgba(30,40,33,0.07)] dark:bg-dark-card">
+            <img
+              src="assets/images/gallery-2.webp"
+              alt="Pampered cream-white Persian cat resting on a warm beige linen cushion"
+              width="600"
+              height="480"
+              loading="lazy"
+              class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+            >
+            <figcaption class="absolute inset-x-0 bottom-0 flex flex-col gap-0.5 bg-gradient-to-t from-ink/85 to-transparent px-5 pt-7 pb-4.5 text-white">
+              <span class="text-[0.68rem] font-semibold tracking-[0.16em] uppercase text-[#EBD1C2]">Feline Spa</span>
+              <span class="font-heading text-[1.08rem]">Plush Persian Conditioning</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal group relative overflow-hidden rounded-[18px] border border-olive/55 bg-sage shadow-[0_14px_36px_rgba(30,40,33,0.07)] dark:bg-dark-card">
+            <img
+              src="assets/images/gallery-3.webp"
+              alt="Happy cream Maltipoo enjoying a gentle botanical bubble bath in a porcelain tub"
+              width="600"
+              height="480"
+              loading="lazy"
+              class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+            >
+            <figcaption class="absolute inset-x-0 bottom-0 flex flex-col gap-0.5 bg-gradient-to-t from-ink/85 to-transparent px-5 pt-7 pb-4.5 text-white">
+              <span class="text-[0.68rem] font-semibold tracking-[0.16em] uppercase text-[#EBD1C2]">Bath &amp; Spa</span>
+              <span class="font-heading text-[1.08rem]">Warm Botanical Soak</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal group relative overflow-hidden rounded-[18px] border border-olive/55 bg-sage shadow-[0_14px_36px_rgba(30,40,33,0.07)] dark:bg-dark-card sm:col-span-2">
+            <img
+              src="assets/images/gallery-4.webp"
+              alt="Before and after grooming transformation of an apricot Cockapoo showing a neatly sculpted coat"
+              width="800"
+              height="520"
+              loading="lazy"
+              class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+            >
+            <figcaption class="absolute inset-x-0 bottom-0 flex flex-col gap-0.5 bg-gradient-to-t from-ink/85 to-transparent px-5 pt-7 pb-4.5 text-white">
+              <span class="text-[0.68rem] font-semibold tracking-[0.16em] uppercase text-[#EBD1C2]">Before &amp; After</span>
+              <span class="font-heading text-[1.08rem]">Signature Scissor Transformation</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal group relative overflow-hidden rounded-[18px] border border-olive/55 bg-sage shadow-[0_14px_36px_rgba(30,40,33,0.07)] dark:bg-dark-card">
+            <img
+              src="assets/images/gallery-5.webp"
+              alt="Freshly styled Cavalier King Charles Spaniel sitting on a warm oak and cream linen bench"
+              width="600"
+              height="480"
+              loading="lazy"
+              class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+            >
+            <figcaption class="absolute inset-x-0 bottom-0 flex flex-col gap-0.5 bg-gradient-to-t from-ink/85 to-transparent px-5 pt-7 pb-4.5 text-white">
+              <span class="text-[0.68rem] font-semibold tracking-[0.16em] uppercase text-[#EBD1C2]">Styled Pet</span>
+              <span class="font-heading text-[1.08rem]">Velvet Spaniel Trim</span>
+            </figcaption>
+          </figure>
+
+          <figure class="reveal group relative overflow-hidden rounded-[18px] border border-olive/55 bg-sage shadow-[0_14px_36px_rgba(30,40,33,0.07)] dark:bg-dark-card">
+            <img
+              src="assets/images/gallery-6.webp"
+              alt="Tiny freshly groomed white Maltese relaxing in a warm cream spa robe"
+              width="600"
+              height="480"
+              loading="lazy"
+              class="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+            >
+            <figcaption class="absolute inset-x-0 bottom-0 flex flex-col gap-0.5 bg-gradient-to-t from-ink/85 to-transparent px-5 pt-7 pb-4.5 text-white">
+              <span class="text-[0.68rem] font-semibold tracking-[0.16em] uppercase text-[#EBD1C2]">Spa Lounge</span>
+              <span class="font-heading text-[1.08rem]">Post-Bath Comfort Rest</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION G — PRICING (Soft Sage Green Section + White Cards) -->
+    <section id="pricing" aria-labelledby="pricing-heading" class="bg-sage py-16 dark:bg-dark-card sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-[1220px] px-4.5 sm:px-6">
+        <div class="reveal mx-auto mb-14 max-w-[680px] text-center">
+          <span class="mb-3 inline-block text-[0.74rem] font-semibold tracking-[0.22em] uppercase text-terracotta-text dark:text-terracotta">SAMPLE PACKAGES</span>
+          <h2 id="pricing-heading" class="mb-4 font-heading text-[clamp(1.75rem,3.4vw,2.85rem)] leading-tight font-semibold text-ink dark:text-ivory">
+            Our Grooming Packages
+          </h2>
+          <p class="text-base leading-relaxed text-muted dark:text-[#B6C0AE]">
+            Illustrative starting packages tailored with gentle care for dogs and cats.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 items-stretch gap-5.5 sm:grid-cols-2 lg:grid-cols-4">
+          <!-- Package 1: Basic Grooming -->
+          <article class="reveal flex flex-col rounded-[18px] border border-olive/55 bg-white px-6 pt-8.5 pb-7 shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-1.5 hover:border-olive hover:shadow-xl dark:bg-dark-surface">
+            <div class="mb-5.5 border-b border-ink/10 pb-5.5 dark:border-ivory/10">
+              <span class="mb-2 block text-[0.7rem] font-semibold tracking-[0.18em] text-terracotta-text dark:text-terracotta">PACKAGE 01</span>
+              <h3 class="mb-3.5 font-heading text-[1.45rem] font-semibold text-ink dark:text-ivory">Basic Grooming</h3>
+              <p class="mb-2.5 flex items-baseline gap-2">
+                <span class="text-[0.82rem] text-muted dark:text-[#B6C0AE]">Sample</span>
+                <span class="font-heading text-[2.2rem] leading-none font-bold text-forest dark:text-sage">&#8377;499</span>
+              </p>
+              <p class="text-[0.88rem] text-muted dark:text-[#B6C0AE]">Essential hygiene, gentle bath, and nail care.</p>
+            </div>
+            <ul class="mb-7 grid flex-1 gap-3 text-[0.9rem] text-ink-secondary dark:text-[#E8EBDD]">
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Warm botanical bath &amp; gentle rinse</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Low-noise towel &amp; warm air dry</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Full brush-out &amp; gentle ear cleaning</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Careful nail trimming &amp; paw balm</li>
+            </ul>
+            <a
+              href="#booking"
+              data-service-select="Bathing – ₹499"
+              class="inline-flex w-full items-center justify-center rounded-full border-[1.5px] border-forest px-6 py-3 text-[0.92rem] font-medium text-forest transition-all duration-300 hover:-translate-y-0.5 hover:border-olive hover:bg-olive hover:text-ink dark:border-olive dark:text-sage"
+            >
+              Book Now
+            </a>
+          </article>
+
+          <!-- Package 2: Premium Grooming (Featured) -->
+          <article class="reveal relative flex flex-col rounded-[18px] border-[1.5px] border-terracotta bg-white px-6 pt-8.5 pb-7 shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl dark:bg-dark-elevated">
+            <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-terracotta px-4 py-1 text-[0.68rem] font-semibold tracking-[0.14em] whitespace-nowrap text-ink">
+              MOST POPULAR
+            </div>
+            <div class="mb-5.5 border-b border-ink/10 pb-5.5 dark:border-ivory/10">
+              <span class="mb-2 block text-[0.7rem] font-semibold tracking-[0.18em] text-terracotta-text dark:text-terracotta">PACKAGE 02</span>
+              <h3 class="mb-3.5 font-heading text-[1.45rem] font-semibold text-ink dark:text-ivory">Premium Grooming</h3>
+              <p class="mb-2.5 flex items-baseline gap-2">
+                <span class="text-[0.82rem] text-muted dark:text-[#B6C0AE]">Sample</span>
+                <span class="font-heading text-[2.2rem] leading-none font-bold text-forest dark:text-sage">&#8377;999</span>
+              </p>
+              <p class="text-[0.88rem] text-muted dark:text-[#B6C0AE]">Our signature full-service grooming session.</p>
+            </div>
+            <ul class="mb-7 grid flex-1 gap-3 text-[0.9rem] text-ink-secondary dark:text-[#E8EBDD]">
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Everything in Basic Grooming</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Hydrating coat conditioning mask</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Breed-inspired haircut &amp; scissoring</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Face, sanitary &amp; paw pad detailing</li>
+            </ul>
+            <a
+              href="#booking"
+              data-service-select="Full Grooming – ₹999"
+              class="inline-flex w-full items-center justify-center rounded-full bg-forest px-6 py-3 text-[0.92rem] font-medium text-white shadow-md transition-all duration-300 hover:-translate-y-0.5 hover:bg-olive hover:text-ink dark:bg-olive dark:text-ink dark:hover:bg-sage"
+            >
+              Book Now
+            </a>
+          </article>
+
+          <!-- Package 3: Luxury Spa Package -->
+          <article class="reveal flex flex-col rounded-[18px] border border-olive/55 bg-white px-6 pt-8.5 pb-7 shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-1.5 hover:border-olive hover:shadow-xl dark:bg-dark-surface">
+            <div class="mb-5.5 border-b border-ink/10 pb-5.5 dark:border-ivory/10">
+              <span class="mb-2 block text-[0.7rem] font-semibold tracking-[0.18em] text-terracotta-text dark:text-terracotta">PACKAGE 03</span>
+              <h3 class="mb-3.5 font-heading text-[1.45rem] font-semibold text-ink dark:text-ivory">Luxury Spa Package</h3>
+              <p class="mb-2.5 flex items-baseline gap-2">
+                <span class="text-[0.82rem] text-muted dark:text-[#B6C0AE]">Sample</span>
+                <span class="font-heading text-[2.2rem] leading-none font-bold text-forest dark:text-sage">&#8377;1,499</span>
+              </p>
+              <p class="text-[0.88rem] text-muted dark:text-[#B6C0AE]">Restorative botanical spa soak and deep coat care.</p>
+            </div>
+            <ul class="mb-7 grid flex-1 gap-3 text-[0.9rem] text-ink-secondary dark:text-[#E8EBDD]">
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Everything in Premium Grooming</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Oatmeal &amp; chamomile soothing soak</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Gentle blueberry facial &amp; de-shedding</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Shea paw &amp; nose massage finish</li>
+            </ul>
+            <a
+              href="#booking"
+              data-service-select="Luxury Spa – ₹1,499"
+              class="inline-flex w-full items-center justify-center rounded-full border-[1.5px] border-forest px-6 py-3 text-[0.92rem] font-medium text-forest transition-all duration-300 hover:-translate-y-0.5 hover:border-olive hover:bg-olive hover:text-ink dark:border-olive dark:text-sage"
+            >
+              Book Now
+            </a>
+          </article>
+
+          <!-- Package 4: Complete Pet Care -->
+          <article class="reveal flex flex-col rounded-[18px] border border-olive/55 bg-white px-6 pt-8.5 pb-7 shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-1.5 hover:border-olive hover:shadow-xl dark:bg-dark-surface">
+            <div class="mb-5.5 border-b border-ink/10 pb-5.5 dark:border-ivory/10">
+              <span class="mb-2 block text-[0.7rem] font-semibold tracking-[0.18em] text-terracotta-text dark:text-terracotta">PACKAGE 04</span>
+              <h3 class="mb-3.5 font-heading text-[1.45rem] font-semibold text-ink dark:text-ivory">Complete Pet Care</h3>
+              <p class="mb-2.5 flex items-baseline gap-2">
+                <span class="text-[0.82rem] text-muted dark:text-[#B6C0AE]">Sample</span>
+                <span class="font-heading text-[2.2rem] leading-none font-bold text-forest dark:text-sage">&#8377;2,499</span>
+              </p>
+              <p class="text-[0.88rem] text-muted dark:text-[#B6C0AE]">Head-to-tail VIP spa ritual and extended coat therapy.</p>
+            </div>
+            <ul class="mb-7 grid flex-1 gap-3 text-[0.9rem] text-ink-secondary dark:text-[#E8EBDD]">
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Everything in Luxury Spa Package</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Deep undercoat detangling &amp; silk mist</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Teeth brushing &amp; aromatic relaxation</li>
+              <li class="relative pl-6 before:absolute before:left-0 before:font-bold before:text-terracotta-text dark:before:text-terracotta before:content-['✓']">Complimentary keepsake silk bow</li>
+            </ul>
+            <a
+              href="#booking"
+              data-service-select="Complete Pet Care – ₹2,499"
+              class="inline-flex w-full items-center justify-center rounded-full border-[1.5px] border-forest px-6 py-3 text-[0.92rem] font-medium text-forest transition-all duration-300 hover:-translate-y-0.5 hover:border-olive hover:bg-olive hover:text-ink dark:border-olive dark:text-sage"
+            >
+              Book Now
+            </a>
+          </article>
+        </div>
+
+        <p class="reveal mx-auto mt-7 max-w-[760px] text-center text-[0.84rem] text-muted dark:text-[#B6C0AE]">
+          * Sample pricing shown is editable and for display purposes only. Final grooming rates depend on pet size, coat type, coat condition, temperament, and specific service requirements.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION H — TESTIMONIALS (Soft Ivory Section + White Cards) -->
+    <section id="testimonials" aria-labelledby="testimonials-heading" class="bg-ivory py-16 dark:bg-dark-page sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-[1220px] px-4.5 sm:px-6">
+        <div class="reveal mx-auto mb-14 max-w-[680px] text-center">
+          <span class="mb-3 inline-block text-[0.74rem] font-semibold tracking-[0.22em] uppercase text-terracotta-text dark:text-terracotta">ILLUSTRATIVE GUEST STORIES</span>
+          <h2 id="testimonials-heading" class="mb-4 font-heading text-[clamp(1.75rem,3.4vw,2.85rem)] leading-tight font-semibold text-ink dark:text-ivory">
+            Happy Pets, Happy Parents
+          </h2>
+          <p class="text-base leading-relaxed text-muted dark:text-[#B6C0AE]">
+            Sample client testimonials illustrating the calm, attentive experience we strive to deliver.
+          </p>
+        </div>
+
+        <div class="mx-auto grid max-w-[540px] grid-cols-1 gap-6.5 lg:max-w-none lg:grid-cols-3">
+          <article class="reveal flex flex-col rounded-[18px] border border-olive/55 bg-white px-6.5 py-7.5 shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-1.5 hover:border-olive dark:bg-dark-surface">
+            <div class="mb-4.5 flex items-center justify-between">
+              <span class="rounded-full border border-olive/55 bg-sage px-2.5 py-1 text-[0.68rem] font-semibold tracking-[0.1em] uppercase text-forest dark:bg-dark-card dark:text-sage">Sample Review</span>
+              <div class="tracking-[2px] text-terracotta-text dark:text-terracotta" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <blockquote class="mb-6 flex-1 text-[0.95rem] leading-[1.8] text-ink-secondary dark:text-[#E8EBDD]">
+              &ldquo;Our anxious Poodle usually trembles at groomers, yet here she walked out calm, soft as cashmere, and genuinely happy. The quiet environment makes all the difference.&rdquo;
+            </blockquote>
+            <footer class="flex items-center gap-3 border-t border-ink/10 pt-4 dark:border-ivory/10">
+              <span class="inline-flex h-10.5 w-10.5 items-center justify-center rounded-full border border-terracotta/55 bg-sage font-heading font-bold text-forest dark:bg-dark-card dark:text-sage" aria-hidden="true">E</span>
+              <div>
+                <p class="text-[0.94rem] font-semibold text-ink dark:text-ivory">Elena M. (Sample)</p>
+                <p class="text-[0.8rem] text-muted dark:text-[#B6C0AE]">Toy Poodle Parent</p>
+              </div>
+            </footer>
+          </article>
+
+          <article class="reveal flex flex-col rounded-[18px] border border-olive/55 bg-white px-6.5 py-7.5 shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-1.5 hover:border-olive dark:bg-dark-surface">
+            <div class="mb-4.5 flex items-center justify-between">
+              <span class="rounded-full border border-olive/55 bg-sage px-2.5 py-1 text-[0.68rem] font-semibold tracking-[0.1em] uppercase text-forest dark:bg-dark-card dark:text-sage">Sample Review</span>
+              <div class="tracking-[2px] text-terracotta-text dark:text-terracotta" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <blockquote class="mb-6 flex-1 text-[0.95rem] leading-[1.8] text-ink-secondary dark:text-[#E8EBDD]">
+              &ldquo;Finding gentle feline grooming felt impossible until PAW &amp; POLISH. Our Persian cat came home completely relaxed, tangle-free, and smelling faintly of chamomile.&rdquo;
+            </blockquote>
+            <footer class="flex items-center gap-3 border-t border-ink/10 pt-4 dark:border-ivory/10">
+              <span class="inline-flex h-10.5 w-10.5 items-center justify-center rounded-full border border-terracotta/55 bg-sage font-heading font-bold text-forest dark:bg-dark-card dark:text-sage" aria-hidden="true">D</span>
+              <div>
+                <p class="text-[0.94rem] font-semibold text-ink dark:text-ivory">Daniel R. (Sample)</p>
+                <p class="text-[0.8rem] text-muted dark:text-[#B6C0AE]">Persian Cat Parent</p>
+              </div>
+            </footer>
+          </article>
+
+          <article class="reveal flex flex-col rounded-[18px] border border-olive/55 bg-white px-6.5 py-7.5 shadow-[0_14px_36px_rgba(30,40,33,0.07)] transition-all duration-300 hover:-translate-y-1.5 hover:border-olive dark:bg-dark-surface">
+            <div class="mb-4.5 flex items-center justify-between">
+              <span class="rounded-full border border-olive/55 bg-sage px-2.5 py-1 text-[0.68rem] font-semibold tracking-[0.1em] uppercase text-forest dark:bg-dark-card dark:text-sage">Sample Review</span>
+              <div class="tracking-[2px] text-terracotta-text dark:text-terracotta" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            </div>
+            <blockquote class="mb-6 flex-1 text-[0.95rem] leading-[1.8] text-ink-secondary dark:text-[#E8EBDD]">
+              &ldquo;Spotless salon, thoughtful updates, and the most natural scissor cut our Spaniel has ever had. You can feel the genuine warmth from the moment you step inside.&rdquo;
+            </blockquote>
+            <footer class="flex items-center gap-3 border-t border-ink/10 pt-4 dark:border-ivory/10">
+              <span class="inline-flex h-10.5 w-10.5 items-center justify-center rounded-full border border-terracotta/55 bg-sage font-heading font-bold text-forest dark:bg-dark-card dark:text-sage" aria-hidden="true">S</span>
+              <div>
+                <p class="text-[0.94rem] font-semibold text-ink dark:text-ivory">Sophia K. (Sample)</p>
+                <p class="text-[0.8rem] text-muted dark:text-[#B6C0AE]">Cavalier Spaniel Parent</p>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION I — APPOINTMENT BOOKING (Soft Sage Section + Centered White Card) -->
+    <section id="booking" aria-labelledby="booking-heading" class="bg-sage py-16 dark:bg-dark-card sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-[1220px] px-4.5 sm:px-6">
+        <div class="reveal mx-auto mb-12 max-w-[680px] text-center">
+          <span class="mb-3 inline-block text-[0.74rem] font-semibold tracking-[0.22em] uppercase text-terracotta-text dark:text-terracotta">BOOK AN APPOINTMENT</span>
+          <h2 id="booking-heading" class="mb-4 font-heading text-[clamp(1.75rem,3.4vw,2.85rem)] leading-tight font-semibold text-ink dark:text-ivory">
+            Your Pet&rsquo;s Next Spa Day Starts Here.
+          </h2>
+          <p class="text-base leading-relaxed text-muted dark:text-[#B6C0AE]">
+            Give your furry friend the care they deserve. Book a grooming session in a few quick steps.
+          </p>
+        </div>
+
+        <div class="reveal mx-auto max-w-[720px] rounded-[26px] border border-olive/55 bg-white p-6.5 shadow-[0_14px_36px_rgba(30,40,33,0.07)] dark:bg-dark-surface sm:p-10">
+          <form id="booking-form" class="grid gap-4.5" novalidate>
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div class="flex flex-col gap-1.5">
+                <label for="owner-name" class="text-[0.85rem] font-medium text-ink-secondary dark:text-[#E8EBDD]">Pet Owner Name <span class="text-terracotta-text dark:text-terracotta">*</span></label>
+                <input type="text" id="owner-name" name="ownerName" placeholder="e.g. Clara Bennett" required autocomplete="name" class="w-full rounded-[10px] border border-olive/55 bg-ivory px-3.5 py-3 text-ink focus:border-forest focus:outline-none focus:ring-2 focus:ring-terracotta/45 dark:bg-dark-page dark:text-ivory">
+                <span class="min-h-4 text-[0.78rem] text-[#A63630] dark:text-[#F28B82]" id="error-owner-name" role="alert"></span>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="phone-number" class="text-[0.85rem] font-medium text-ink-secondary dark:text-[#E8EBDD]">Phone Number <span class="text-terracotta-text dark:text-terracotta">*</span></label>
+                <input type="tel" id="phone-number" name="phoneNumber" placeholder="e.g. (555) 234-5678" required autocomplete="tel" class="w-full rounded-[10px] border border-olive/55 bg-ivory px-3.5 py-3 text-ink focus:border-forest focus:outline-none focus:ring-2 focus:ring-terracotta/45 dark:bg-dark-page dark:text-ivory">
+                <span class="min-h-4 text-[0.78rem] text-[#A63630] dark:text-[#F28B82]" id="error-phone-number" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div class="flex flex-col gap-1.5">
+                <label for="pet-type" class="text-[0.85rem] font-medium text-ink-secondary dark:text-[#E8EBDD]">Pet Type <span class="text-terracotta-text dark:text-terracotta">*</span></label>
+                <select id="pet-type" name="petType" required class="w-full rounded-[10px] border border-olive/55 bg-ivory px-3.5 py-3 text-ink focus:border-forest focus:outline-none focus:ring-2 focus:ring-terracotta/45 dark:bg-dark-page dark:text-ivory">
+                  <option value="">Select Dog or Cat</option>
+                  <option value="Dog">Dog</option>
+                  <option value="Cat">Cat</option>
+                </select>
+                <span class="min-h-4 text-[0.78rem] text-[#A63630] dark:text-[#F28B82]" id="error-pet-type" role="alert"></span>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="pet-name" class="text-[0.85rem] font-medium text-ink-secondary dark:text-[#E8EBDD]">Pet Name <span class="text-terracotta-text dark:text-terracotta">*</span></label>
+                <input type="text" id="pet-name" name="petName" placeholder="e.g. Biscuit" required class="w-full rounded-[10px] border border-olive/55 bg-ivory px-3.5 py-3 text-ink focus:border-forest focus:outline-none focus:ring-2 focus:ring-terracotta/45 dark:bg-dark-page dark:text-ivory">
+                <span class="min-h-4 text-[0.78rem] text-[#A63630] dark:text-[#F28B82]" id="error-pet-name" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              <div class="flex flex-col gap-1.5">
+                <label for="grooming-service" class="text-[0.85rem] font-medium text-ink-secondary dark:text-[#E8EBDD]">Grooming Service <span class="text-terracotta-text dark:text-terracotta">*</span></label>
+                <select id="grooming-service" name="groomingService" required class="w-full rounded-[10px] border border-olive/55 bg-ivory px-3.5 py-3 text-ink focus:border-forest focus:outline-none focus:ring-2 focus:ring-terracotta/45 dark:bg-dark-page dark:text-ivory">
+                  <option value="">Select a service</option>
+                  <option value="Bathing – ₹499">Bathing &ndash; &#8377;499</option>
+                  <option value="Haircut & Styling – ₹499">Haircut &amp; Styling &ndash; &#8377;499</option>
+                  <option value="Nail Trimming – ₹499">Nail Trimming &ndash; &#8377;499</option>
+                  <option value="Full Grooming – ₹999">Full Grooming &ndash; &#8377;999</option>
+                  <option value="Luxury Spa – ₹1,499">Luxury Spa Package &ndash; &#8377;1,499</option>
+                  <option value="Complete Pet Care – ₹2,499">Complete Pet Care &ndash; &#8377;2,499</option>
+                </select>
+                <span class="min-h-4 text-[0.78rem] text-[#A63630] dark:text-[#F28B82]" id="error-grooming-service" role="alert"></span>
+              </div>
+
+              <div class="flex flex-col gap-1.5">
+                <label for="appointment-date" class="text-[0.85rem] font-medium text-ink-secondary dark:text-[#E8EBDD]">Preferred Appointment Date <span class="text-terracotta-text dark:text-terracotta">*</span></label>
+                <input type="date" id="appointment-date" name="appointmentDate" required class="w-full rounded-[10px] border border-olive/55 bg-ivory px-3.5 py-3 text-ink focus:border-forest focus:outline-none focus:ring-2 focus:ring-terracotta/45 dark:bg-dark-page dark:text-ivory">
+                <span class="min-h-4 text-[0.78rem] text-[#A63630] dark:text-[#F28B82]" id="error-appointment-date" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="time-slot" class="text-[0.85rem] font-medium text-ink-secondary dark:text-[#E8EBDD]">Preferred Time Slot <span class="text-terracotta-text dark:text-terracotta">*</span></label>
+              <select id="time-slot" name="timeSlot" required class="w-full rounded-[10px] border border-olive/55 bg-ivory px-3.5 py-3 text-ink focus:border-forest focus:outline-none focus:ring-2 focus:ring-terracotta/45 dark:bg-dark-page dark:text-ivory">
+                <option value="">Select a time slot</option>
+                <option value="09:30 AM – 11:00 AM">09:30 AM &ndash; 11:00 AM</option>
+                <option value="11:30 AM – 01:00 PM">11:30 AM &ndash; 01:00 PM</option>
+                <option value="02:00 PM – 03:30 PM">02:00 PM &ndash; 03:30 PM</option>
+                <option value="04:00 PM – 05:30 PM">04:00 PM &ndash; 05:30 PM</option>
+              </select>
+              <span class="min-h-4 text-[0.78rem] text-[#A63630] dark:text-[#F28B82]" id="error-time-slot" role="alert"></span>
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <label for="additional-message" class="text-[0.85rem] font-medium text-ink-secondary dark:text-[#E8EBDD]">Additional Message (Optional)</label>
+              <textarea id="additional-message" name="additionalMessage" rows="3" placeholder="Any breed details, coat notes, or special care requests..." class="w-full rounded-[10px] border border-olive/55 bg-ivory px-3.5 py-3 text-ink focus:border-forest focus:outline-none focus:ring-2 focus:ring-terracotta/45 dark:bg-dark-page dark:text-ivory"></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="group inline-flex w-full cursor-pointer items-center justify-center gap-2.5 rounded-full bg-forest px-7.5 py-3.5 text-[0.96rem] font-medium text-white shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:bg-olive hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50 dark:bg-olive dark:text-ink dark:hover:bg-sage"
+            >
+              <span>Confirm Appointment</span>
+              <span class="inline-block transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true">&rarr;</span>
+            </button>
+
+            <div id="form-success" class="flex items-start gap-3.5 rounded-[10px] border border-forest bg-sage px-4.5 py-4 dark:border-olive dark:bg-dark-card" role="status" aria-live="polite" hidden>
+              <div class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-forest font-bold text-white dark:bg-olive dark:text-ink" aria-hidden="true">&#10003;</div>
+              <div>
+                <p class="mb-1 text-[0.94rem] font-semibold text-ink dark:text-ivory">Appointment Request Received</p>
+                <p id="form-success-summary" class="text-[0.85rem] text-ink-secondary dark:text-[#E8EBDD]"></p>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SECTION J — FOOTER (Deep Forest Green Botanical Anchor) -->
+  <footer id="footer" class="border-t border-olive/30 bg-forest-deep pt-18 pb-8 text-ivory dark:bg-dark-footer">
+    <div class="mx-auto max-w-[1220px] px-4.5 sm:px-6">
+      <div class="grid grid-cols-1 gap-10 border-b border-ivory/15 pb-12 sm:grid-cols-2 lg:grid-cols-[1.35fr_0.8fr_0.9fr_1.1fr]">
+        <div>
+          <a href="#home" class="group inline-flex items-center gap-3">
+            <span class="inline-flex text-terracotta transition-transform duration-300 group-hover:scale-105" aria-hidden="true">
+              <svg viewBox="0 0 40 40" width="38" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.25"/>
+                <path d="M20 28.5C15.8 28.5 13 26.2 13 23.1C13 20.6 15.9 18.2 20 18.2C24.1 18.2 27 20.6 27 23.1C27 26.2 24.2 28.5 20 28.5Z" stroke="currentColor" stroke-width="1.4"/>
+                <ellipse cx="12.6" cy="16.4" rx="1.9" ry="2.6" transform="rotate(-18 12.6 16.4)" stroke="currentColor" stroke-width="1.3"/>
+                <ellipse cx="17.3" cy="12.9" rx="1.9" ry="2.7" transform="rotate(-6 17.3 12.9)" stroke="currentColor" stroke-width="1.3"/>
+                <ellipse cx="22.7" cy="12.9" rx="1.9" ry="2.7" transform="rotate(6 22.7 12.9)" stroke="currentColor" stroke-width="1.3"/>
+                <ellipse cx="27.4" cy="16.4" rx="1.9" ry="2.6" transform="rotate(18 27.4 16.4)" stroke="currentColor" stroke-width="1.3"/>
+              </svg>
+            </span>
+            <span class="flex flex-col leading-none">
+              <span class="font-heading text-[1.2rem] font-bold tracking-[0.08em] text-white">PAW &amp; POLISH</span>
+              <span class="mt-1 text-[0.62rem] font-medium tracking-[0.24em] text-sage">LUXURY PET SPA</span>
+            </span>
+          </a>
+          <p class="mt-4 mb-6 max-w-[310px] text-[0.9rem] leading-[1.75] text-[#D2D8CC]">
+            A calm, sunlit grooming sanctuary dedicated to gentle handling, botanical coat care, and timeless pet styling.
+          </p>
+          <div class="flex gap-3" aria-label="Social Media">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="PAW &amp; POLISH on Instagram" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-terracotta/60 text-terracotta transition-all duration-300 hover:-translate-y-0.5 hover:border-olive hover:bg-olive hover:text-ink">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="PAW &amp; POLISH on Facebook" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-terracotta/60 text-terracotta transition-all duration-300 hover:-translate-y-0.5 hover:border-olive hover:bg-olive hover:text-ink">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+              </svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="PAW &amp; POLISH on YouTube" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-terracotta/60 text-terracotta transition-all duration-300 hover:-translate-y-0.5 hover:border-olive hover:bg-olive hover:text-ink">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="mb-4.5 font-heading text-[1.15rem] font-semibold text-white">Quick Links</h3>
+          <ul class="grid gap-2.5 text-[0.88rem] break-words text-[#D2D8CC]">
+            <li><a href="#home" class="transition-all hover:pl-1 hover:text-terracotta">Home</a></li>
+            <li><a href="#services" class="transition-all hover:pl-1 hover:text-terracotta">Services</a></li>
+            <li><a href="#about" class="transition-all hover:pl-1 hover:text-terracotta">About Us</a></li>
+            <li><a href="#gallery" class="transition-all hover:pl-1 hover:text-terracotta">Gallery</a></li>
+            <li><a href="#pricing" class="transition-all hover:pl-1 hover:text-terracotta">Pricing</a></li>
+            <li><a href="#booking" class="transition-all hover:pl-1 hover:text-terracotta">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="mb-4.5 font-heading text-[1.15rem] font-semibold text-white">Grooming Services</h3>
+          <ul class="grid gap-2.5 text-[0.88rem] break-words text-[#D2D8CC]">
+            <li><a href="#services" class="transition-all hover:pl-1 hover:text-terracotta">Full Grooming</a></li>
+            <li><a href="#services" class="transition-all hover:pl-1 hover:text-terracotta">Bath &amp; Spa</a></li>
+            <li><a href="#services" class="transition-all hover:pl-1 hover:text-terracotta">Styling &amp; Trimming</a></li>
+            <li><a href="#pricing" class="transition-all hover:pl-1 hover:text-terracotta">Basic Grooming (&#8377;499)</a></li>
+            <li><a href="#pricing" class="transition-all hover:pl-1 hover:text-terracotta">Luxury Spa (&#8377;1,499)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="mb-4.5 font-heading text-[1.15rem] font-semibold text-white">Contact Details</h3>
+          <ul class="grid gap-2.5 text-[0.88rem] break-words text-[#D2D8CC]">
+            <li><span class="font-medium text-[#E7B89E]">Address:</span> [123 Ivory Lane, Suite 4B]</li>
+            <li><span class="font-medium text-[#E7B89E]">Phone:</span> [Salon Phone Placeholder]</li>
+            <li><span class="font-medium text-[#E7B89E]">Email:</span> [concierge@pawandpolish-example.com]</li>
+            <li><span class="font-medium text-[#E7B89E]">Hours:</span> [Tue &ndash; Sun, 9:00 AM &ndash; 6:00 PM]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="flex flex-col items-center justify-between gap-3 pt-6.5 text-center text-[0.84rem] text-[#BCC5B5] sm:flex-row sm:text-left">
+        <p>Copyright &copy; 2026 PAW &amp; POLISH. All rights reserved.</p>
+        <p class="text-[0.72rem] tracking-[0.22em] text-[#E7B89E]">LOVE &bull; CARE &bull; GROOM</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button -->
+  <button
+    type="button"
+    id="back-to-top"
+    aria-label="Back to top"
+    class="back-to-top invisible fixed right-6 bottom-6 z-40 inline-flex h-11.5 w-11.5 translate-y-3 cursor-pointer items-center justify-center rounded-full border-[1.5px] border-forest bg-white text-forest opacity-0 shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:border-olive hover:bg-olive hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-terracotta/50 dark:border-olive dark:bg-dark-surface dark:text-sage"
+  >
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="src/main.js" defer></script>
+</body>
+</html>

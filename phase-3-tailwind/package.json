@@ -1,0 +1,15 @@
+{
+  "name": "paw-and-polish-luxury-pet-spa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PAW & POLISH — Luxury Pet Grooming Salon website built with Tailwind CSS v4 and Vanilla JavaScript.",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
+
